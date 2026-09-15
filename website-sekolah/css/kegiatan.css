@@ -1,0 +1,1422 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    background: #fffafb;
+    color: #303044;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+:root {
+    --pink: #e83e8c;
+    --pink-dark: #c72d72;
+    --pink-light: #fff3f8;
+    --pink-soft: #fde3ef;
+    --pink-border: #f5dce8;
+
+    --text: #303044;
+    --text-light: #707080;
+    --white: #ffffff;
+
+    --shadow-sm: 0 8px 25px rgba(68, 35, 52, .06);
+    --shadow-md: 0 18px 45px rgba(68, 35, 52, .10);
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar {
+    width: 100%;
+    height: 78px;
+
+    background: rgba(255, 255, 255, .94);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid #f4e7ed;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    width: min(1180px, 92%);
+    height: 100%;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 43px;
+    height: 52px;
+    object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.05;
+}
+
+.logo-text strong {
+    color: #293247;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.logo-text span {
+    color: var(--pink);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.logo-text small {
+    color: #9999a5;
+    font-size: 7px;
+    margin-top: 5px;
+    letter-spacing: .2px;
+}
+
+
+/* =====================================================
+   MENU
+===================================================== */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-menu a {
+    position: relative;
+
+    color: #5b5b6b;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    padding: 30px 0;
+
+    transition: .3s ease;
+}
+
+.nav-menu a:hover {
+    color: var(--pink);
+}
+
+.nav-menu a.active {
+    color: var(--pink);
+}
+
+.nav-menu a.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: 0;
+
+    width: 28px;
+    height: 3px;
+
+    transform: translateX(-50%);
+
+    background: var(--pink);
+
+    border-radius: 10px 10px 0 0;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 470px;
+
+    background:
+        radial-gradient(
+            circle at 8% 15%,
+            rgba(255, 207, 228, .75),
+            transparent 27%
+        ),
+        radial-gradient(
+            circle at 95% 85%,
+            rgba(247, 190, 215, .55),
+            transparent 28%
+        ),
+        linear-gradient(
+            135deg,
+            #fff1f7 0%,
+            #fff9fc 55%,
+            #fff1f7 100%
+        );
+}
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    border: 1px solid rgba(232, 62, 140, .14);
+
+    border-radius: 50%;
+
+    top: -130px;
+    left: -90px;
+}
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    border: 1px solid rgba(232, 62, 140, .12);
+
+    border-radius: 50%;
+
+    right: -180px;
+    bottom: -190px;
+}
+
+
+/* =====================================================
+   HERO CONTAINER
+===================================================== */
+
+.hero-container {
+    width: min(1120px, 92%);
+    min-height: 470px;
+
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: .95fr 1.05fr;
+
+    align-items: center;
+
+    gap: 60px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =====================================================
+   HERO CONTENT
+===================================================== */
+
+.hero-content {
+    padding: 50px 0;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+
+    background: #fff;
+    color: var(--pink);
+
+    border: 1px solid #f8d8e7;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 1.2px;
+
+    padding: 9px 16px;
+
+    border-radius: 30px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 6px 20px rgba(232, 62, 140, .08);
+}
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+
+    color: var(--text);
+
+    font-size: clamp(37px, 4vw, 55px);
+
+    line-height: 1.08;
+
+    max-width: 540px;
+
+    letter-spacing: -.7px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--pink);
+}
+
+.hero p {
+    color: var(--text-light);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    max-width: 470px;
+
+    margin-top: 20px;
+}
+
+
+/* =====================================================
+   HERO BUTTON
+===================================================== */
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+
+    margin-top: 27px;
+
+    padding: 13px 21px;
+
+    background: var(--pink);
+    color: #fff;
+
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    box-shadow:
+        0 10px 25px rgba(232, 62, 140, .25);
+
+    transition: .3s ease;
+}
+
+.hero-button:hover {
+    background: var(--pink-dark);
+    transform: translateY(-3px);
+    box-shadow:
+        0 14px 30px rgba(232, 62, 140, .30);
+}
+
+.hero-button span {
+    font-size: 17px;
+}
+
+
+/* =====================================================
+   HERO IMAGE
+===================================================== */
+
+.hero-image {
+    height: 320px;
+
+    position: relative;
+
+    padding: 12px;
+}
+
+.hero-image::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    border: 1.5px solid rgba(232, 62, 140, .28);
+
+    border-radius: 28px;
+
+    transform: rotate(2deg);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 22px;
+
+    position: relative;
+    z-index: 2;
+
+    box-shadow:
+        0 20px 45px rgba(50, 30, 40, .16);
+}
+
+
+/* =====================================================
+   IMAGE BADGE
+===================================================== */
+
+.image-badge {
+    position: absolute;
+
+    z-index: 5;
+
+    right: 28px;
+    bottom: 25px;
+
+    background: rgba(255, 255, 255, .94);
+
+    color: var(--pink);
+
+    padding: 10px 16px;
+
+    border-radius: 30px;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    letter-spacing: .7px;
+
+    box-shadow:
+        0 10px 25px rgba(30, 20, 25, .15);
+}
+
+
+/* =====================================================
+   HERO DECORATION
+===================================================== */
+
+.hero-decoration {
+    position: absolute;
+
+    color: var(--pink);
+
+    z-index: 3;
+
+    opacity: .65;
+}
+
+.decoration-one {
+    left: 5%;
+    bottom: 45px;
+
+    font-size: 40px;
+
+    transform: rotate(-18deg);
+}
+
+.decoration-two {
+    right: 45%;
+    top: 70px;
+
+    font-size: 28px;
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.intro {
+    padding: 90px 20px 55px;
+
+    text-align: center;
+
+    background: #fff;
+}
+
+.intro-container {
+    width: min(760px, 92%);
+
+    margin: auto;
+}
+
+.section-label {
+    color: var(--pink);
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 1.7px;
+}
+
+.intro h2 {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(31px, 4vw, 44px);
+
+    line-height: 1.18;
+
+    margin-top: 12px;
+
+    color: var(--text);
+}
+
+.intro h2 span {
+    color: var(--pink);
+}
+
+.intro p {
+    margin-top: 18px;
+
+    color: var(--text-light);
+
+    font-size: 14px;
+
+    line-height: 1.9;
+}
+
+
+/* =====================================================
+   ACTIVITIES
+===================================================== */
+
+.activities {
+    width: min(1050px, 92%);
+
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 28px;
+
+    padding: 25px 0 100px;
+}
+
+
+/* =====================================================
+   ACTIVITY CARD
+===================================================== */
+
+.activity-card {
+    min-height: 255px;
+
+    display: grid;
+
+    /*
+       FOTO DIPERKECIL
+       TEKS DIBUAT LEBIH LUAS
+    */
+
+    grid-template-columns: 36% 64%;
+
+    background: #fff;
+
+    border: 1px solid var(--pink-border);
+
+    border-radius: 25px;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow-sm);
+
+    position: relative;
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+.activity-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+
+    background: #fff0f7;
+
+    right: -55px;
+    top: -55px;
+
+    opacity: .7;
+}
+
+.activity-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: var(--shadow-md);
+}
+
+
+/* =====================================================
+   REVERSE
+===================================================== */
+
+.activity-card.reverse {
+    grid-template-columns: 64% 36%;
+}
+
+.activity-card.reverse .activity-image {
+    order: 2;
+}
+
+.activity-card.reverse .activity-content {
+    order: 1;
+}
+
+
+/* =====================================================
+   ACTIVITY IMAGE FRAME
+===================================================== */
+
+.activity-image {
+    position: relative;
+
+    min-height: 255px;
+
+    padding: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f7,
+            #fde4ef
+        );
+
+    overflow: hidden;
+}
+
+.activity-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 25px rgba(72, 34, 53, .12);
+
+    transition: transform .6s ease;
+}
+
+.activity-card:hover .activity-image img {
+    transform: scale(1.045);
+}
+
+
+/* =====================================================
+   IMAGE OVERLAY
+===================================================== */
+
+.activity-image::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 15px;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+            180deg,
+            transparent 55%,
+            rgba(38, 24, 31, .16)
+        );
+
+    pointer-events: none;
+}
+
+
+/* =====================================================
+   NUMBER
+===================================================== */
+
+.number {
+    position: absolute;
+
+    z-index: 5;
+
+    top: 25px;
+    left: 25px;
+
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255,255,255,.94);
+
+    color: var(--pink);
+
+    border-radius: 50%;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,.12);
+}
+
+
+/*
+   Kalau reverse, nomor tetap di sisi kiri
+   gambar agar terlihat seperti badge foto
+*/
+
+.activity-card.reverse .number {
+    left: 25px;
+    right: auto;
+}
+
+
+/* =====================================================
+   ACTIVITY CONTENT
+===================================================== */
+
+.activity-content {
+    position: relative;
+    z-index: 2;
+
+    padding: 35px 48px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: flex-start;
+}
+
+.activity-icon {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--pink),
+            #ef70aa
+        );
+
+    color: #fff;
+
+    border-radius: 14px;
+
+    font-size: 20px;
+
+    margin-bottom: 13px;
+
+    box-shadow:
+        0 8px 20px rgba(232, 62, 140, .20);
+
+    transform: rotate(-3deg);
+}
+
+.activity-category {
+    display: inline-block;
+
+    width: fit-content;
+
+    background: #fff0f6;
+
+    color: var(--pink);
+
+    border: 1px solid #f9dce9;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    letter-spacing: .9px;
+
+    padding: 6px 11px;
+
+    border-radius: 20px;
+
+    margin-bottom: 9px;
+}
+
+.activity-content h2 {
+    color: var(--text);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 26px;
+
+    line-height: 1.25;
+
+    margin-bottom: 10px;
+}
+
+.activity-content p {
+    color: #737381;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    max-width: 600px;
+}
+
+
+/* =====================================================
+   ACTIVITY BUTTON
+===================================================== */
+
+.activity-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    width: fit-content;
+
+    margin-top: 17px;
+
+    padding: 10px 17px;
+
+    background: #fff;
+
+    color: var(--pink);
+
+    border: 1px solid #f3cddd;
+
+    border-radius: 30px;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    box-shadow: 0 5px 15px rgba(232, 62, 140, .07);
+
+    transition: .3s ease;
+}
+
+.activity-button:hover {
+    background: var(--pink);
+
+    color: #fff;
+
+    border-color: var(--pink);
+
+    transform: translateX(4px);
+
+    box-shadow:
+        0 8px 20px rgba(232, 62, 140, .22);
+}
+
+.activity-button span {
+    font-size: 15px;
+}
+
+
+/* =====================================================
+   CLOSING
+===================================================== */
+
+.closing {
+    position: relative;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            #ffe2ef,
+            transparent 45%
+        ),
+        linear-gradient(
+            180deg,
+            #fff,
+            #fff1f7
+        );
+
+    padding: 85px 20px 100px;
+
+    overflow: hidden;
+}
+
+.closing::before {
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 150px;
+
+    background: #fbd9e8;
+
+    border-radius: 50%;
+
+    left: 50%;
+    bottom: -120px;
+
+    transform: translateX(-50%);
+
+    opacity: .7;
+}
+
+.closing-decoration {
+    color: var(--pink);
+
+    font-size: 29px;
+
+    margin-bottom: 10px;
+}
+
+.closing h2 {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(32px, 4vw, 48px);
+
+    line-height: 1.15;
+
+    color: var(--text);
+
+    margin-top: 10px;
+}
+
+.closing h2 span {
+    display: block;
+
+    color: var(--pink);
+}
+
+.closing p {
+    color: #777785;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    margin-top: 15px;
+}
+
+
+/* =====================================================
+   BACK BUTTON
+===================================================== */
+
+.back-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 25px;
+
+    padding: 13px 24px;
+
+    background: var(--pink);
+
+    color: #fff;
+
+    border-radius: 30px;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    box-shadow:
+        0 10px 25px rgba(232, 62, 140, .23);
+
+    transition: .3s ease;
+}
+
+.back-button:hover {
+    background: var(--pink-dark);
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 14px 30px rgba(232, 62, 140, .28);
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer {
+    background:
+        linear-gradient(
+            135deg,
+            #292938,
+            #22222f
+        );
+
+    color: white;
+}
+
+.footer-container {
+    width: min(1050px, 92%);
+
+    margin: auto;
+
+    padding: 42px 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 45px;
+}
+
+.footer-brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.footer-brand img {
+    width: 45px;
+    height: 50px;
+
+    object-fit: contain;
+}
+
+.footer-brand strong {
+    font-size: 12px;
+}
+
+.footer-brand p {
+    color: #aaaaba;
+
+    font-size: 9px;
+
+    margin-top: 5px;
+}
+
+.footer-address {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    max-width: 400px;
+}
+
+.footer-address span {
+    font-size: 18px;
+}
+
+.footer-address p {
+    color: #b8b8c5;
+
+    font-size: 10px;
+
+    line-height: 1.7;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,.08);
+
+    width: min(1050px, 92%);
+
+    margin: auto;
+
+    padding: 18px 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.footer-bottom p,
+.footer-bottom span {
+    color: #8e8e9c;
+
+    font-size: 9px;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 950px) {
+
+    .nav-menu {
+        gap: 16px;
+    }
+
+    .nav-menu a {
+        font-size: 9px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+        padding: 60px 0 70px;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-content {
+        text-align: center;
+        padding: 0;
+    }
+
+    .hero h1,
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        width: min(700px, 100%);
+        height: 330px;
+
+        margin: auto;
+    }
+
+    .activity-card,
+    .activity-card.reverse {
+        grid-template-columns: 40% 60%;
+    }
+
+    .activity-content {
+        padding: 30px 30px;
+    }
+
+    .activity-content h2 {
+        font-size: 23px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        height: auto;
+    }
+
+    .nav-container {
+        padding: 12px 0;
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .nav-menu {
+        width: 100%;
+
+        overflow-x: auto;
+
+        justify-content: flex-start;
+
+        gap: 19px;
+
+        padding-bottom: 4px;
+
+        scrollbar-width: none;
+    }
+
+    .nav-menu::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-menu a {
+        white-space: nowrap;
+
+        padding: 8px 0;
+
+        font-size: 10px;
+    }
+
+    .nav-menu a.active::after {
+        bottom: 0;
+    }
+
+
+    /* HERO */
+
+    .hero-container {
+        width: 90%;
+
+        padding: 50px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .hero-image {
+        height: 230px;
+
+        padding: 8px;
+    }
+
+    .hero-image img {
+        border-radius: 18px;
+    }
+
+    .hero-image::before {
+        border-radius: 22px;
+    }
+
+    .image-badge {
+        right: 20px;
+        bottom: 18px;
+
+        padding: 8px 12px;
+
+        font-size: 8px;
+    }
+
+
+    /* INTRO */
+
+    .intro {
+        padding: 65px 18px 45px;
+    }
+
+    .intro h2 {
+        font-size: 30px;
+    }
+
+    .intro p {
+        font-size: 12px;
+    }
+
+
+    /* ACTIVITIES */
+
+    .activities {
+        width: 92%;
+
+        gap: 20px;
+
+        padding-bottom: 70px;
+    }
+
+
+    /*
+       DI HP FOTO DI ATAS
+       TAPI TIDAK TERLALU BESAR
+    */
+
+    .activity-card,
+    .activity-card.reverse {
+        display: flex;
+
+        flex-direction: column;
+
+        border-radius: 21px;
+    }
+
+    .activity-card.reverse .activity-image,
+    .activity-card.reverse .activity-content {
+        order: initial;
+    }
+
+    .activity-image {
+        width: 100%;
+
+        height: 205px;
+
+        min-height: 205px;
+
+        padding: 11px;
+    }
+
+    .activity-image img {
+        border-radius: 15px;
+    }
+
+    .activity-image::after {
+        inset: 11px;
+
+        border-radius: 15px;
+    }
+
+    .number {
+        top: 20px;
+        left: 20px;
+
+        width: 34px;
+        height: 34px;
+
+        font-size: 10px;
+    }
+
+    .activity-card.reverse .number {
+        left: 20px;
+    }
+
+    .activity-content {
+        padding: 25px 22px 28px;
+    }
+
+    .activity-icon {
+        width: 40px;
+        height: 40px;
+
+        font-size: 18px;
+    }
+
+    .activity-category {
+        font-size: 7px;
+    }
+
+    .activity-content h2 {
+        font-size: 22px;
+    }
+
+    .activity-content p {
+        font-size: 11px;
+
+        line-height: 1.75;
+    }
+
+
+    /* CLOSING */
+
+    .closing {
+        padding: 70px 20px 80px;
+    }
+
+    .closing h2 {
+        font-size: 32px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-container {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        padding: 35px 0;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+
+        padding: 17px 0;
+    }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+    .logo-text strong {
+        font-size: 13px;
+    }
+
+    .logo-text span {
+        font-size: 11px;
+    }
+
+    .logo-text small {
+        font-size: 6px;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    .hero-image {
+        height: 200px;
+    }
+
+    .activity-image {
+        height: 180px;
+
+        min-height: 180px;
+    }
+
+    .activity-content {
+        padding: 22px 19px 25px;
+    }
+
+    .activity-content h2 {
+        font-size: 20px;
+    }
+
+    .activity-content p {
+        font-size: 10.5px;
+    }
+
+    .activity-button {
+        font-size: 9px;
+    }
+}

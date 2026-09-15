@@ -1,0 +1,2013 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    color: #482235;
+    background: #ffffff;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+    border: none;
+}
+
+
+/* =====================================================
+   ROOT
+===================================================== */
+
+:root {
+    --pink: #e83e8c;
+    --pink-dark: #c72d72;
+    --pink-light: #fff0f6;
+    --pink-soft: #fdf7fa;
+
+    --text: #482235;
+    --text-light: #765b68;
+
+    --white: #ffffff;
+
+    --border: rgba(232, 62, 140, .10);
+
+    --shadow:
+        0 12px 35px rgba(72, 34, 53, .08);
+
+    --shadow-hover:
+        0 20px 50px rgba(72, 34, 53, .14);
+}
+
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.container {
+    width: min(1140px, 90%);
+    margin: auto;
+}
+
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(255, 255, 255, .96);
+
+    backdrop-filter: blur(14px);
+
+    border-bottom:
+        1px solid rgba(232, 62, 140, .08);
+}
+
+.nav-container {
+    width: min(1200px, 92%);
+    min-height: 76px;
+
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+
+    object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+
+    line-height: 1.1;
+}
+
+.logo-text strong {
+    color: var(--pink-dark);
+
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.logo-text span {
+    margin-top: 3px;
+
+    color: var(--text-light);
+
+    font-size: 10px;
+    letter-spacing: 1.8px;
+}
+
+
+/* =====================================================
+   NAVIGATION
+===================================================== */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+
+    gap: 3px;
+}
+
+.nav-menu a {
+    position: relative;
+
+    padding: 8px 11px;
+
+    color: #654b59;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: .3s ease;
+}
+
+.nav-menu a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 11px;
+    right: 11px;
+    bottom: 0;
+
+    height: 2px;
+
+    border-radius: 10px;
+
+    background: var(--pink);
+
+    transform: scaleX(0);
+
+    transition: .3s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--pink-dark);
+}
+
+.nav-menu a:hover::after,
+.nav-menu a.active::after {
+    transform: scaleX(1);
+}
+
+
+/* =====================================================
+   MENU TOGGLE
+===================================================== */
+
+.menu-toggle {
+    display: none;
+
+    width: 42px;
+    height: 42px;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background: var(--pink-light);
+    color: var(--pink-dark);
+
+    font-size: 21px;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.menu-toggle:hover {
+    background: #ffe1ee;
+}
+
+
+/* =====================================================
+   HERO / HEADER PENGUMUMAN
+===================================================== */
+
+.announcement-hero {
+    position: relative;
+    min-height: 500px;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    padding: 80px 20px;
+
+    background-image: url("../images/informasi.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* =====================================================
+   OVERLAY PINK DI ATAS FOTO
+===================================================== */
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    z-index: 1;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(45, 25, 37, .88) 0%,
+            rgba(105, 30, 65, .76) 38%,
+            rgba(232, 62, 140, .55) 100%
+        );
+}
+
+
+/* Tambahan warna pink lembut */
+
+.hero-overlay::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(199, 45, 114, .35),
+            transparent 55%,
+            rgba(232, 62, 140, .28)
+        );
+}
+
+
+/* =====================================================
+   HERO CONTENT
+===================================================== */
+
+.hero-content {
+    position: relative;
+
+    z-index: 5;
+
+    width: min(1140px, 90%);
+
+    margin: auto;
+
+    text-align: left;
+
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   LABEL
+===================================================== */
+
+.hero-label {
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 10px 20px;
+
+    margin-bottom: 22px;
+
+    background: rgba(255, 255, 255, .13);
+
+    border-left: 4px solid var(--pink);
+
+    border-radius: 0 8px 8px 0;
+
+    color: #ffffff;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.8px;
+
+    backdrop-filter: blur(8px);
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, .15);
+
+    animation: fadeDown .7s ease both;
+}
+
+
+/* =====================================================
+   JUDUL HERO
+===================================================== */
+
+.hero-content h1 {
+    margin: 0;
+
+    max-width: 850px;
+
+    color: #ffffff;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(48px, 6vw, 72px);
+
+    font-weight: 700;
+
+    line-height: 1.05;
+
+    letter-spacing: -1.5px;
+
+    text-shadow:
+        0 4px 18px rgba(0, 0, 0, .28);
+
+    animation:
+        fadeUp .8s ease both;
+}
+
+
+/* =====================================================
+   NAMA SEKOLAH
+===================================================== */
+
+.hero-content h1 span {
+    display: block;
+
+    margin-top: 8px;
+
+    color: #ff9ac2;
+
+    font-size: .65em;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    letter-spacing: -.5px;
+
+    text-shadow:
+        0 3px 14px rgba(0, 0, 0, .25);
+}
+
+
+/* =====================================================
+   GARIS PEMISAH
+===================================================== */
+
+.hero-divider {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    gap: 12px;
+
+    margin: 22px 0 18px;
+}
+
+.hero-divider span {
+    width: 55px;
+
+    height: 2px;
+
+    border-radius: 20px;
+
+    background: #ffffff;
+
+    opacity: .9;
+}
+
+.hero-divider i {
+    color: #ff9ac2;
+
+    font-size: 15px;
+
+    font-style: normal;
+}
+
+
+/* =====================================================
+   DESKRIPSI
+===================================================== */
+
+.hero-content > p {
+    width: min(680px, 100%);
+
+    margin: 0;
+
+    color:
+        rgba(255, 255, 255, .92);
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, .35);
+
+    animation:
+        fadeUp .9s ease .1s both;
+}
+
+
+/* =====================================================
+   DEKORASI HERO
+===================================================== */
+
+.hero-decoration {
+    position: absolute;
+
+    z-index: 2;
+
+    pointer-events: none;
+
+    border-radius: 50%;
+}
+
+
+/* DEKORASI KIRI */
+
+.decoration-one {
+    width: 260px;
+    height: 260px;
+
+    left: -150px;
+    bottom: -130px;
+
+    border:
+        35px solid rgba(255, 255, 255, .09);
+}
+
+
+/* DEKORASI KANAN */
+
+.decoration-two {
+    width: 360px;
+    height: 360px;
+
+    right: -190px;
+    top: -180px;
+
+    background:
+        rgba(255, 255, 255, .08);
+}
+
+
+/* =====================================================
+   ANIMASI
+===================================================== */
+
+@keyframes fadeDown {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-15px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+/* =====================================================
+   TAMBAHAN SOFT LIGHT
+===================================================== */
+
+.hero-overlay::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 255, 255, .13),
+            transparent 65%
+        );
+}
+
+
+/* =====================================================
+   HERO CONTENT
+===================================================== */
+
+.hero-content {
+    position: relative;
+
+    z-index: 5;
+
+    width: min(800px, 92%);
+
+    margin: auto;
+
+    text-align: center;
+
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   HERO LABEL
+===================================================== */
+
+.hero-label {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 9px 20px;
+
+    margin-bottom: 22px;
+
+    background: rgba(255, 255, 255, .94);
+
+    border:
+        1px solid rgba(255, 255, 255, .5);
+
+    border-radius: 50px;
+
+    color: var(--pink-dark);
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 1.8px;
+
+    box-shadow:
+        0 10px 30px rgba(72, 34, 53, .15);
+
+    animation:
+        fadeDown .7s ease both;
+}
+
+
+/* =====================================================
+   HERO TITLE
+===================================================== */
+
+.hero-content h1 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(42px, 5.5vw, 64px);
+
+    font-weight: 800;
+
+    line-height: 1.05;
+
+    letter-spacing: -1px;
+
+    text-shadow:
+        0 3px 14px rgba(72, 34, 53, .30);
+
+    animation:
+        fadeUp .8s ease both;
+}
+
+
+/* =====================================================
+   NAMA SEKOLAH
+===================================================== */
+
+.hero-content h1 span {
+    display: block;
+
+    margin-top: 8px;
+
+    color: #ffffff;
+
+    font-size: .68em;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    letter-spacing: -.3px;
+
+    text-shadow:
+        0 3px 12px rgba(72, 34, 53, .30);
+}
+
+
+/* =====================================================
+   HERO DIVIDER
+===================================================== */
+
+.hero-divider {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 11px;
+
+    margin: 19px auto 17px;
+}
+
+.hero-divider span {
+    width: 52px;
+    height: 2px;
+
+    border-radius: 20px;
+
+    background: #ffffff;
+
+    opacity: .85;
+}
+
+.hero-divider i {
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-style: normal;
+
+    text-shadow:
+        0 2px 8px rgba(72, 34, 53, .25);
+}
+
+
+/* =====================================================
+   HERO DESCRIPTION
+===================================================== */
+
+.hero-content > p {
+    width: min(630px, 100%);
+
+    margin: auto;
+
+    color: rgba(255, 255, 255, .95);
+
+    font-size: 15px;
+
+    line-height: 1.75;
+
+    text-shadow:
+        0 2px 8px rgba(72, 34, 53, .25);
+
+    animation:
+        fadeUp .9s ease .1s both;
+}
+
+
+/* =====================================================
+   HERO DECORATION
+===================================================== */
+
+.hero-circle {
+    position: absolute;
+
+    z-index: 2;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+/* =====================================================
+   CIRCLE LEFT
+===================================================== */
+
+.hero-circle-left {
+    width: 250px;
+    height: 250px;
+
+    left: -125px;
+    top: 50px;
+
+    border:
+        34px solid rgba(255, 255, 255, .13);
+}
+
+
+/* =====================================================
+   CIRCLE RIGHT
+===================================================== */
+
+.hero-circle-right {
+    width: 310px;
+    height: 310px;
+
+    right: -150px;
+    bottom: -175px;
+
+    background:
+        rgba(255, 255, 255, .10);
+}
+
+
+/* =====================================================
+   ANIMATION
+===================================================== */
+
+@keyframes fadeDown {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-15px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.announcement-intro {
+    padding: 72px 0 40px;
+
+    text-align: center;
+}
+
+.section-label {
+    display: inline-block;
+
+    margin-bottom: 9px;
+
+    color: var(--pink-dark);
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.8px;
+}
+
+.announcement-intro h2 {
+    max-width: 700px;
+
+    margin:
+        0 auto 15px;
+
+    color: var(--text);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(31px, 4vw, 45px);
+
+    line-height: 1.15;
+}
+
+.announcement-intro h2 span {
+    color: var(--pink);
+}
+
+.announcement-intro p {
+    width: min(670px, 100%);
+
+    margin: auto;
+
+    color: var(--text-light);
+
+    font-size: 15px;
+
+    line-height: 1.75;
+}
+
+
+/* =====================================================
+   ANNOUNCEMENT SECTION
+===================================================== */
+
+.announcement-section {
+    padding: 25px 0 90px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #fff9fc 100%
+        );
+}
+
+.announcement-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.announcement-card {
+    position: relative;
+
+    min-height: 455px;
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border:
+        1px solid var(--border);
+
+    border-radius: 24px;
+
+    box-shadow:
+        var(--shadow);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+.announcement-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 150px;
+    height: 150px;
+
+    top: -65px;
+    right: -65px;
+
+    border-radius: 50%;
+
+    background:
+        var(--pink-light);
+
+    transition:
+        transform .4s ease;
+}
+
+.announcement-card:hover {
+    transform:
+        translateY(-6px);
+
+    box-shadow:
+        var(--shadow-hover);
+}
+
+.announcement-card:hover::before {
+    transform:
+        scale(1.25);
+}
+
+
+/* =====================================================
+   CARD ICON
+===================================================== */
+
+.card-icon {
+    position: relative;
+
+    z-index: 2;
+
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 18px;
+
+    border-radius: 18px;
+
+    background:
+        var(--pink-light);
+
+    font-size: 27px;
+
+    box-shadow:
+        0 8px 20px rgba(232, 62, 140, .08);
+}
+
+
+/* =====================================================
+   CARD NUMBER
+===================================================== */
+
+.card-number {
+    position: absolute;
+
+    top: 24px;
+    right: 27px;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 50px;
+
+    font-weight: 800;
+
+    line-height: 1;
+
+    color:
+        rgba(232, 62, 140, .07);
+}
+
+
+/* =====================================================
+   CARD CATEGORY
+===================================================== */
+
+.card-category {
+    position: relative;
+
+    margin-bottom: 6px;
+
+    color: var(--pink);
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.4px;
+}
+
+
+/* =====================================================
+   CARD TITLE
+===================================================== */
+
+.announcement-card h3 {
+    position: relative;
+
+    margin-bottom: 12px;
+
+    color: var(--text);
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size: 27px;
+
+    line-height: 1.2;
+}
+
+
+/* =====================================================
+   CARD DESCRIPTION
+===================================================== */
+
+.announcement-card > p {
+    position: relative;
+
+    margin-bottom: 19px;
+
+    color: var(--text-light);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   PPDB OPTIONS
+===================================================== */
+
+.ppdb-options {
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+
+    margin-bottom: 20px;
+}
+
+.ppdb-option {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 10px 12px;
+
+    border:
+        1px solid rgba(232, 62, 140, .07);
+
+    border-radius: 14px;
+
+    background:
+        #fff8fb;
+
+    transition: .3s ease;
+}
+
+.ppdb-option:hover {
+    transform:
+        translateX(3px);
+
+    border-color:
+        rgba(232, 62, 140, .16);
+}
+
+.ppdb-option > span {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 11px;
+
+    background:
+        #ffffff;
+
+    font-size: 18px;
+}
+
+.ppdb-option div {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.ppdb-option strong {
+    color: var(--text);
+
+    font-size: 13px;
+}
+
+.ppdb-option small {
+    color: var(--text-light);
+
+    font-size: 11px;
+
+    line-height: 1.4;
+}
+
+
+/* =====================================================
+   MINI INFO
+===================================================== */
+
+.mini-info {
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+}
+
+.mini-info div {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 8px 11px;
+
+    border-radius: 12px;
+
+    background:
+        #fff8fb;
+}
+
+.mini-info span {
+    width: 31px;
+    height: 31px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 9px;
+
+    background:
+        #ffffff;
+
+    font-size: 15px;
+}
+
+.mini-info p {
+    color: var(--text-light);
+
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   HOLIDAY BOX
+===================================================== */
+
+.holiday-box {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    padding: 15px;
+
+    margin:
+        7px 0 23px;
+
+    border-radius: 17px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f6,
+            #fffafd
+        );
+
+    border:
+        1px solid rgba(232, 62, 140, .08);
+}
+
+.holiday-icon {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 15px;
+
+    background:
+        #ffffff;
+
+    font-size: 24px;
+}
+
+.holiday-box div:last-child {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.holiday-box strong {
+    color: var(--text);
+
+    font-size: 15px;
+}
+
+.holiday-box span {
+    color: var(--text-light);
+
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   LATEST LIST
+===================================================== */
+
+.latest-list {
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+}
+
+.latest-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    padding: 9px 11px;
+
+    border-radius: 12px;
+
+    background:
+        #fff8fb;
+}
+
+.latest-item span {
+    width: 31px;
+    height: 31px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border-radius: 9px;
+
+    background:
+        var(--pink);
+
+    color: #ffffff;
+
+    font-size: 10px;
+
+    font-weight: 800;
+}
+
+.latest-item p {
+    color: var(--text-light);
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.announcement-button {
+    position: relative;
+
+    width: fit-content;
+
+    margin-top: auto;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 11px 18px;
+
+    border-radius: 50px;
+
+    background:
+        var(--pink);
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 8px 20px rgba(232, 62, 140, .18);
+
+    transition: .3s ease;
+}
+
+.announcement-button span {
+    font-size: 18px;
+
+    line-height: 0;
+
+    transition: .3s ease;
+}
+
+.announcement-button:hover {
+    background:
+        var(--pink-dark);
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 12px 25px rgba(199, 45, 114, .23);
+}
+
+.announcement-button:hover span {
+    transform:
+        translateX(4px);
+}
+
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.announcement-cta {
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 78px 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e83e8c,
+            #c72d72
+        );
+
+    color: #ffffff;
+}
+
+.announcement-cta::before {
+    content: "";
+
+    position: absolute;
+
+    width: 330px;
+    height: 330px;
+
+    top: -170px;
+    right: -130px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(255,255,255,.08);
+}
+
+.announcement-cta::after {
+    content: "";
+
+    position: absolute;
+
+    width: 210px;
+    height: 210px;
+
+    left: -90px;
+    bottom: -130px;
+
+    border:
+        32px solid rgba(255,255,255,.07);
+
+    border-radius: 50%;
+}
+
+
+/* =====================================================
+   CTA CONTENT
+===================================================== */
+
+.cta-content {
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+}
+
+.cta-content > span {
+    display: block;
+
+    margin-bottom: 11px;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.8px;
+
+    opacity: .85;
+}
+
+.cta-content h2 {
+    margin-bottom: 14px;
+
+    font-family:
+        "Playfair Display",
+        serif;
+
+    font-size:
+        clamp(32px, 4vw, 48px);
+
+    line-height: 1.15;
+}
+
+.cta-content h2 strong {
+    display: block;
+}
+
+.cta-content p {
+    max-width: 570px;
+
+    margin:
+        auto auto 24px;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    opacity: .9;
+}
+
+.cta-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 11px 21px;
+
+    border-radius: 50px;
+
+    background:
+        #ffffff;
+
+    color:
+        var(--pink-dark);
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    transition: .3s ease;
+}
+
+.cta-button:hover {
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 12px 25px rgba(0,0,0,.14);
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer {
+    background:
+        #321a28;
+
+    color:
+        #ffffff;
+}
+
+.footer-container {
+    width: min(1140px, 90%);
+
+    margin: auto;
+
+    padding: 55px 0;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 55px;
+}
+
+
+/* =====================================================
+   FOOTER LOGO
+===================================================== */
+
+.footer-logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 15px;
+}
+
+.footer-logo img {
+    width: 50px;
+    height: 50px;
+
+    object-fit: contain;
+}
+
+.footer-logo div {
+    display: flex;
+
+    flex-direction: column;
+}
+
+.footer-logo strong {
+    color: #ffffff;
+
+    font-size: 16px;
+}
+
+.footer-logo span {
+    font-size: 10px;
+
+    letter-spacing: 1.8px;
+
+    opacity: .65;
+}
+
+
+/* =====================================================
+   FOOTER TEXT
+===================================================== */
+
+.footer-brand > p {
+    color:
+        rgba(255,255,255,.60);
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+.footer-info h4 {
+    margin-bottom: 14px;
+
+    color: #ffffff;
+
+    font-size: 15px;
+}
+
+.footer-info p {
+    max-width: 500px;
+
+    margin-bottom: 10px;
+
+    color:
+        rgba(255,255,255,.60);
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+
+/* =====================================================
+   FOOTER BOTTOM
+===================================================== */
+
+.footer-bottom {
+    padding: 17px 20px;
+
+    text-align: center;
+
+    border-top:
+        1px solid rgba(255,255,255,.08);
+}
+
+.footer-bottom p {
+    color:
+        rgba(255,255,255,.45);
+
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1050px) {
+
+    .nav-menu {
+        gap: 0;
+    }
+
+    .nav-menu a {
+        padding:
+            7px 8px;
+
+        font-size: 12px;
+    }
+
+    .announcement-grid {
+        gap: 20px;
+    }
+
+    .announcement-card {
+        padding: 27px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE NAVIGATION
+===================================================== */
+
+@media (max-width: 850px) {
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: absolute;
+
+        left: 4%;
+        right: 4%;
+
+        top: 70px;
+
+        padding: 12px;
+
+        display: none;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 2px;
+
+        background:
+            #ffffff;
+
+        border-radius:
+            18px;
+
+        box-shadow:
+            0 15px 40px rgba(72, 34, 53, .13);
+    }
+
+    .nav-menu.show {
+        display: flex;
+    }
+
+    .nav-menu a {
+        padding:
+            11px 13px;
+
+        border-radius:
+            10px;
+
+        font-size:
+            13px;
+    }
+
+    .nav-menu a:hover,
+    .nav-menu a.active {
+        background:
+            var(--pink-light);
+    }
+
+    .nav-menu a::after {
+        display: none;
+    }
+
+    .announcement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    /* NAVBAR */
+
+    .nav-container {
+        min-height: 68px;
+    }
+
+    .logo img {
+        width: 43px;
+        height: 43px;
+    }
+
+    .logo-text strong {
+        font-size: 13px;
+    }
+
+    .logo-text span {
+        font-size: 9px;
+    }
+
+
+    /* HERO */
+
+    .announcement-hero {
+        min-height: 410px;
+
+        padding:
+            60px 18px;
+    }
+
+    .hero-content {
+        width: 95%;
+    }
+
+    .hero-label {
+        padding:
+            8px 15px;
+
+        margin-bottom: 17px;
+
+        font-size: 9px;
+
+        letter-spacing: 1.3px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+
+        letter-spacing: -.7px;
+    }
+
+    .hero-content h1 span {
+        margin-top: 6px;
+
+        font-size: 27px;
+    }
+
+    .hero-divider {
+        margin:
+            15px auto;
+    }
+
+    .hero-divider span {
+        width: 38px;
+    }
+
+    .hero-content > p {
+        font-size: 13px;
+
+        line-height: 1.65;
+    }
+
+
+    /* HERO DECORATION */
+
+    .hero-circle-left {
+        width: 180px;
+        height: 180px;
+
+        left: -90px;
+        top: 40px;
+
+        border-width:
+            25px;
+    }
+
+    .hero-circle-right {
+        width: 210px;
+        height: 210px;
+
+        right: -105px;
+        bottom: -120px;
+    }
+
+
+    /* INTRO */
+
+    .announcement-intro {
+        padding:
+            58px 0 35px;
+    }
+
+    .announcement-intro h2 {
+        font-size: 31px;
+    }
+
+    .announcement-intro p {
+        font-size: 13px;
+    }
+
+
+    /* SECTION */
+
+    .announcement-section {
+        padding-bottom:
+            65px;
+    }
+
+
+    /* CARD */
+
+    .announcement-card {
+        min-height:
+            auto;
+
+        padding:
+            25px 22px;
+
+        border-radius:
+            21px;
+    }
+
+    .announcement-card h3 {
+        font-size:
+            26px;
+    }
+
+    .announcement-card > p {
+        font-size:
+            13px;
+    }
+
+    .card-icon {
+        width: 56px;
+        height: 56px;
+
+        font-size:
+            25px;
+
+        border-radius:
+            16px;
+    }
+
+    .card-number {
+        top: 22px;
+        right: 22px;
+
+        font-size:
+            45px;
+    }
+
+
+    /* CTA */
+
+    .announcement-cta {
+        padding:
+            65px 0;
+    }
+
+    .cta-content h2 {
+        font-size:
+            34px;
+    }
+
+    .cta-content p {
+        font-size:
+            13px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-container {
+        padding:
+            45px 0;
+    }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 400px) {
+
+    .hero-content h1 {
+        font-size:
+            35px;
+    }
+
+    .hero-content h1 span {
+        font-size:
+            24px;
+    }
+
+    .announcement-card h3 {
+        font-size:
+            24px;
+    }
+
+    .announcement-button {
+        width:
+            100%;
+
+        justify-content:
+            center;
+    }
+}
