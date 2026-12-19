@@ -1,3 +1,4 @@
+
 /* =====================================================
    RESET
 ===================================================== */
@@ -8,25 +9,21 @@
     box-sizing: border-box;
 }
 
-
 html {
     scroll-behavior: smooth;
 }
 
-
 body {
     font-family: "DM Sans", sans-serif;
-    background: #fffafb;
-    color: #303044;
+    background: #F7FCFB;
+    color: #244744;
     overflow-x: hidden;
 }
-
 
 img {
     display: block;
     max-width: 100%;
 }
-
 
 a {
     text-decoration: none;
@@ -40,28 +37,27 @@ a {
 
 :root {
 
-    --pink: #e83e8c;
-    --pink-dark: #c72d72;
+    --pink: #75D7CE;
+    --pink-dark: #329F98;
 
-    --pink-light: #fff3f8;
-    --pink-soft: #fde3ef;
-    --pink-border: #f5dce8;
+    --pink-light: #F4FAF9;
+    --pink-soft: #DDF7F4;
+    --pink-border: #D5E9E6;
 
-    --text: #303044;
-    --text-light: #707080;
+    --text: #244744;
+    --text-light: #607B78;
 
     --white: #ffffff;
 
     --shadow-sm:
-        0 8px 25px rgba(68, 35, 52, .07);
+        0 8px 25px rgba(36, 122, 117, .07);
 
     --shadow-md:
-        0 18px 45px rgba(68, 35, 52, .11);
+        0 18px 45px rgba(36, 122, 117, .11);
 
     --shadow-lg:
-        0 25px 65px rgba(68, 35, 52, .15);
+        0 25px 65px rgba(36, 122, 117, .15);
 }
-
 
 
 /* =====================================================
@@ -79,14 +75,13 @@ a {
     -webkit-backdrop-filter: blur(18px);
 
     border-bottom:
-        1px solid #f4e7ed;
+        1px solid #D5E9E6;
 
     position: sticky;
     top: 0;
 
     z-index: 1000;
 }
-
 
 .nav-container {
 
@@ -103,7 +98,6 @@ a {
 }
 
 
-
 /* =====================================================
    LOGO
 ===================================================== */
@@ -117,7 +111,6 @@ a {
     gap: 10px;
 }
 
-
 .logo img {
 
     width: 43px;
@@ -125,7 +118,6 @@ a {
 
     object-fit: contain;
 }
-
 
 .logo-text {
 
@@ -136,20 +128,18 @@ a {
     line-height: 1.05;
 }
 
-
 .logo-text strong {
 
-    color: #293247;
+    color: #244744;
 
     font-size: 15px;
 
     font-weight: 800;
 }
 
-
 .logo-text span {
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     font-size: 13px;
 
@@ -158,10 +148,9 @@ a {
     letter-spacing: 1.5px;
 }
 
-
 .logo-text small {
 
-    color: #9999a5;
+    color: #829B97;
 
     font-size: 7px;
 
@@ -169,7 +158,6 @@ a {
 
     letter-spacing: .2px;
 }
-
 
 
 /* =====================================================
@@ -185,12 +173,11 @@ a {
     gap: 25px;
 }
 
-
 .nav-menu a {
 
     position: relative;
 
-    color: #5b5b6b;
+    color: #607B78;
 
     font-size: 11px;
 
@@ -201,18 +188,15 @@ a {
     transition: .3s ease;
 }
 
-
 .nav-menu a:hover {
 
-    color: var(--pink);
+    color: var(--pink-dark);
 }
-
 
 .nav-menu a.active {
 
-    color: var(--pink);
+    color: var(--pink-dark);
 }
-
 
 .nav-menu a.active::after {
 
@@ -229,12 +213,11 @@ a {
     transform:
         translateX(-50%);
 
-    background: var(--pink);
+    background: var(--pink-dark);
 
     border-radius:
         10px 10px 0 0;
 }
-
 
 
 /* =====================================================
@@ -253,24 +236,23 @@ a {
 
         radial-gradient(
             circle at 8% 15%,
-            rgba(255, 207, 228, .80),
+            rgba(117, 215, 206, .35),
             transparent 27%
         ),
 
         radial-gradient(
             circle at 95% 85%,
-            rgba(247, 190, 215, .60),
+            rgba(189, 237, 232, .55),
             transparent 28%
         ),
 
         linear-gradient(
             135deg,
-            #fff1f7 0%,
-            #fff9fc 55%,
-            #fff1f7 100%
+            #E5F7F5 0%,
+            #F7FCFB 55%,
+            #E5F7F5 100%
         );
 }
-
 
 .hero::before {
 
@@ -283,14 +265,13 @@ a {
 
     border:
         1px solid
-        rgba(232, 62, 140, .14);
+        rgba(50, 159, 152, .14);
 
     border-radius: 50%;
 
     top: -140px;
     left: -100px;
 }
-
 
 .hero::after {
 
@@ -303,14 +284,13 @@ a {
 
     border:
         1px solid
-        rgba(232, 62, 140, .12);
+        rgba(50, 159, 152, .12);
 
     border-radius: 50%;
 
     right: -200px;
     bottom: -220px;
 }
-
 
 
 /* =====================================================
@@ -339,7 +319,6 @@ a {
 }
 
 
-
 /* =====================================================
    HERO CONTENT
 ===================================================== */
@@ -348,7 +327,6 @@ a {
 
     padding: 60px 0;
 }
-
 
 .hero-label {
 
@@ -360,10 +338,10 @@ a {
 
     background: #fff;
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     border:
-        1px solid #f8d8e7;
+        1px solid #D5E9E6;
 
     font-size: 10px;
 
@@ -379,9 +357,8 @@ a {
 
     box-shadow:
         0 6px 20px
-        rgba(232, 62, 140, .08);
+        rgba(50, 159, 152, .08);
 }
-
 
 .hero h1 {
 
@@ -401,14 +378,12 @@ a {
     letter-spacing: -.8px;
 }
 
-
 .hero h1 span {
 
     display: block;
 
-    color: var(--pink);
+    color: var(--pink-dark);
 }
-
 
 .hero p {
 
@@ -422,7 +397,6 @@ a {
 
     margin-top: 22px;
 }
-
 
 
 /* =====================================================
@@ -453,7 +427,6 @@ a {
         var(--shadow-sm);
 }
 
-
 .year-icon {
 
     width: 40px;
@@ -472,12 +445,11 @@ a {
     font-size: 19px;
 }
 
-
 .year-badge small {
 
     display: block;
 
-    color: #999;
+    color: #829B97;
 
     font-size: 8px;
 
@@ -486,18 +458,16 @@ a {
     letter-spacing: 1px;
 }
 
-
 .year-badge strong {
 
     display: block;
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     font-size: 15px;
 
     margin-top: 2px;
 }
-
 
 
 /* =====================================================
@@ -517,7 +487,6 @@ a {
     justify-content: center;
 }
 
-
 .trophy-circle {
 
     width: 270px;
@@ -535,20 +504,19 @@ a {
         radial-gradient(
             circle at 35% 30%,
             #ffffff,
-            #ffe4ef
+            #DDF7F4
         );
 
     border:
         1px solid
-        rgba(232, 62, 140, .18);
+        rgba(50, 159, 152, .18);
 
     box-shadow:
         0 25px 65px
-        rgba(232, 62, 140, .13);
+        rgba(50, 159, 152, .13);
 
     position: relative;
 }
-
 
 .trophy-circle::before {
 
@@ -560,11 +528,10 @@ a {
 
     border:
         1px dashed
-        rgba(232, 62, 140, .25);
+        rgba(50, 159, 152, .25);
 
     border-radius: 50%;
 }
-
 
 .trophy {
 
@@ -573,13 +540,12 @@ a {
     filter:
         drop-shadow(
             0 12px 12px
-            rgba(80, 40, 55, .12)
+            rgba(36, 71, 68, .12)
         );
 
     animation:
         trophyFloat 3s ease-in-out infinite;
 }
-
 
 @keyframes trophyFloat {
 
@@ -593,7 +559,6 @@ a {
     }
 
 }
-
 
 
 /* =====================================================
@@ -624,20 +589,18 @@ a {
     min-width: 130px;
 }
 
-
 .floating-card strong {
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     font-size: 23px;
 
     font-weight: 800;
 }
 
-
 .floating-card span {
 
-    color: #777;
+    color: #607B78;
 
     font-size: 9px;
 
@@ -646,7 +609,6 @@ a {
     margin-top: 2px;
 }
 
-
 .card-one {
 
     left: 5px;
@@ -654,7 +616,6 @@ a {
 
     transform: rotate(-5deg);
 }
-
 
 .card-two {
 
@@ -665,7 +626,6 @@ a {
 }
 
 
-
 /* =====================================================
    DECORATION
 ===================================================== */
@@ -674,13 +634,12 @@ a {
 
     position: absolute;
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     z-index: 3;
 
     opacity: .65;
 }
-
 
 .decoration-one {
 
@@ -692,7 +651,6 @@ a {
     transform: rotate(-18deg);
 }
 
-
 .decoration-two {
 
     right: 45%;
@@ -701,7 +659,6 @@ a {
     font-size: 28px;
 }
 
-
 .decoration-three {
 
     right: 8%;
@@ -709,7 +666,6 @@ a {
 
     font-size: 25px;
 }
-
 
 
 /* =====================================================
@@ -726,7 +682,6 @@ a {
     background: #fff;
 }
 
-
 .intro-container {
 
     width: min(760px, 92%);
@@ -734,10 +689,9 @@ a {
     margin: auto;
 }
 
-
 .section-label {
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     font-size: 10px;
 
@@ -745,7 +699,6 @@ a {
 
     letter-spacing: 1.7px;
 }
-
 
 .intro h2 {
 
@@ -763,12 +716,10 @@ a {
     color: var(--text);
 }
 
-
 .intro h2 span {
 
-    color: var(--pink);
+    color: var(--pink-dark);
 }
-
 
 .intro p {
 
@@ -780,7 +731,6 @@ a {
 
     line-height: 1.9;
 }
-
 
 
 /* =====================================================
@@ -802,7 +752,6 @@ a {
     padding:
         25px 0 100px;
 }
-
 
 
 /* =====================================================
@@ -838,7 +787,6 @@ a {
         box-shadow .35s ease;
 }
 
-
 .prestasi-card:hover {
 
     transform:
@@ -847,7 +795,6 @@ a {
     box-shadow:
         var(--shadow-lg);
 }
-
 
 
 /* =====================================================
@@ -861,7 +808,6 @@ a {
 }
 
 
-
 /* =====================================================
    REVERSE
 ===================================================== */
@@ -872,18 +818,15 @@ a {
         60% 40%;
 }
 
-
 .prestasi-card.reverse .prestasi-image {
 
     order: 2;
 }
 
-
 .prestasi-card.reverse .prestasi-content {
 
     order: 1;
 }
-
 
 
 /* =====================================================
@@ -902,13 +845,12 @@ a {
 
         linear-gradient(
             135deg,
-            #fff0f7,
-            #fde4ef
+            #E5F7F5,
+            #DDF7F4
         );
 
     overflow: hidden;
 }
-
 
 .prestasi-image img {
 
@@ -923,12 +865,11 @@ a {
 
     box-shadow:
         0 12px 30px
-        rgba(72, 34, 53, .14);
+        rgba(36, 71, 68, .14);
 
     transition:
         transform .6s ease;
 }
-
 
 .prestasi-card:hover
 .prestasi-image img {
@@ -936,7 +877,6 @@ a {
     transform:
         scale(1.045);
 }
-
 
 
 /* =====================================================
@@ -966,7 +906,6 @@ a {
 }
 
 
-
 /* =====================================================
    NUMBER
 ===================================================== */
@@ -991,7 +930,7 @@ a {
     background:
         rgba(255,255,255,.95);
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     border-radius: 50%;
 
@@ -1003,7 +942,6 @@ a {
         0 7px 20px
         rgba(0,0,0,.13);
 }
-
 
 
 /* =====================================================
@@ -1022,7 +960,7 @@ a {
     background:
         rgba(255,255,255,.94);
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     padding: 10px 15px;
 
@@ -1038,7 +976,6 @@ a {
         0 8px 20px
         rgba(0,0,0,.12);
 }
-
 
 
 /* =====================================================
@@ -1063,19 +1000,18 @@ a {
     align-items: flex-start;
 }
 
-
 .prestasi-category {
 
     display: inline-block;
 
     background:
-        #fff0f6;
+        #E5F7F5;
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     border:
         1px solid
-        #f9dce9;
+        #D5E9E6;
 
     font-size: 8px;
 
@@ -1089,7 +1025,6 @@ a {
 
     margin-bottom: 11px;
 }
-
 
 .prestasi-content h2 {
 
@@ -1106,10 +1041,9 @@ a {
     margin-bottom: 11px;
 }
 
-
 .prestasi-description {
 
-    color: #737381;
+    color: #607B78;
 
     font-size: 12px;
 
@@ -1117,7 +1051,6 @@ a {
 
     max-width: 620px;
 }
-
 
 
 /* =====================================================
@@ -1138,7 +1071,6 @@ a {
     margin-top: 20px;
 }
 
-
 .achievement-item {
 
     display: flex;
@@ -1150,27 +1082,25 @@ a {
     padding: 10px;
 
     background:
-        #fff8fb;
+        #F7FCFB;
 
     border:
         1px solid
-        #f6e3eb;
+        #D5E9E6;
 
     border-radius: 13px;
 
     transition: .3s ease;
 }
 
-
 .achievement-item:hover {
 
     background:
-        #fff0f6;
+        #E5F7F5;
 
     transform:
         translateX(3px);
 }
-
 
 .medal {
 
@@ -1192,25 +1122,23 @@ a {
 
     box-shadow:
         0 4px 10px
-        rgba(80,40,55,.07);
+        rgba(36,122,117,.07);
 }
-
 
 .achievement-item strong {
 
     display: block;
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     font-size: 10px;
 
     font-weight: 800;
 }
 
-
 .achievement-item p {
 
-    color: #6f6f7c;
+    color: #607B78;
 
     font-size: 9px;
 
@@ -1218,7 +1146,6 @@ a {
 
     margin-top: 2px;
 }
-
 
 
 /* =====================================================
@@ -1243,8 +1170,8 @@ a {
 
         linear-gradient(
             135deg,
-            #fff1f7,
-            #fff9fc
+            #E5F7F5,
+            #F7FCFB
         );
 
     border:
@@ -1253,7 +1180,6 @@ a {
 
     border-radius: 19px;
 }
-
 
 .big-number {
 
@@ -1272,8 +1198,8 @@ a {
     background:
         linear-gradient(
             135deg,
-            var(--pink),
-            #ef70aa
+            #329F98,
+            #247A75
         );
 
     color: #fff;
@@ -1286,15 +1212,14 @@ a {
 
     box-shadow:
         0 10px 25px
-        rgba(232,62,140,.20);
+        rgba(50,159,152,.20);
 }
-
 
 .big-text span {
 
     display: block;
 
-    color: #999;
+    color: #829B97;
 
     font-size: 8px;
 
@@ -1302,7 +1227,6 @@ a {
 
     letter-spacing: 1.2px;
 }
-
 
 .big-text strong {
 
@@ -1318,7 +1242,6 @@ a {
 }
 
 
-
 /* =====================================================
    PASKIBRA
 ===================================================== */
@@ -1328,11 +1251,10 @@ a {
     background:
         linear-gradient(
             135deg,
-            #fff4f5,
+            #E5F7F5,
             #fff
         );
 }
-
 
 .flag-icon {
 
@@ -1354,9 +1276,8 @@ a {
 
     box-shadow:
         0 7px 18px
-        rgba(80,40,55,.08);
+        rgba(36,122,117,.08);
 }
-
 
 
 /* =====================================================
@@ -1381,12 +1302,11 @@ a {
 
     border-left:
         3px solid
-        var(--pink);
+        var(--pink-dark);
 
     border-radius:
         0 12px 12px 0;
 }
-
 
 .achievement-highlight > span {
 
@@ -1395,22 +1315,19 @@ a {
     line-height: 1;
 }
 
-
 .achievement-highlight p {
 
-    color: #747481;
+    color: #607B78;
 
     font-size: 10px;
 
     line-height: 1.7;
 }
 
-
 .achievement-highlight strong {
 
-    color: var(--pink);
+    color: var(--pink-dark);
 }
-
 
 
 /* =====================================================
@@ -1435,13 +1352,12 @@ a {
 
     border-top:
         1px solid
-        #f3e4eb;
+        #D5E9E6;
 }
-
 
 .prestasi-footer span {
 
-    color: #999;
+    color: #829B97;
 
     font-size: 8px;
 
@@ -1450,12 +1366,10 @@ a {
     letter-spacing: .5px;
 }
 
-
 .prestasi-footer span:first-child {
 
-    color: var(--pink);
+    color: var(--pink-dark);
 }
-
 
 
 /* =====================================================
@@ -1472,14 +1386,14 @@ a {
 
         radial-gradient(
             circle at 50% 0%,
-            #ffe2ef,
+            #DDF7F4,
             transparent 45%
         ),
 
         linear-gradient(
             180deg,
             #fff,
-            #fff1f7
+            #E5F7F5
         );
 
     padding:
@@ -1487,7 +1401,6 @@ a {
 
     overflow: hidden;
 }
-
 
 .closing::before {
 
@@ -1499,7 +1412,7 @@ a {
     height: 150px;
 
     background:
-        #fbd9e8;
+        #BDEDE8;
 
     border-radius: 50%;
 
@@ -1512,16 +1425,14 @@ a {
     opacity: .7;
 }
 
-
 .closing-decoration {
 
-    color: var(--pink);
+    color: var(--pink-dark);
 
     font-size: 29px;
 
     margin-bottom: 10px;
 }
-
 
 .closing h2 {
 
@@ -1539,18 +1450,16 @@ a {
     margin-top: 10px;
 }
 
-
 .closing h2 span {
 
     display: block;
 
-    color: var(--pink);
+    color: var(--pink-dark);
 }
-
 
 .closing p {
 
-    color: #777785;
+    color: #607B78;
 
     font-size: 13px;
 
@@ -1558,7 +1467,6 @@ a {
 
     margin-top: 15px;
 }
-
 
 
 /* =====================================================
@@ -1578,7 +1486,7 @@ a {
     padding: 13px 24px;
 
     background:
-        var(--pink);
+        var(--pink-dark);
 
     color: #fff;
 
@@ -1590,25 +1498,23 @@ a {
 
     box-shadow:
         0 10px 25px
-        rgba(232,62,140,.23);
+        rgba(50,159,152,.23);
 
     transition: .3s ease;
 }
 
-
 .back-button:hover {
 
     background:
-        var(--pink-dark);
+        #247A75;
 
     transform:
         translateY(-3px);
 
     box-shadow:
         0 14px 30px
-        rgba(232,62,140,.28);
+        rgba(50,159,152,.28);
 }
-
 
 
 /* =====================================================
@@ -1621,13 +1527,12 @@ a {
 
         linear-gradient(
             135deg,
-            #292938,
-            #22222f
+            #1D4C49,
+            #173F3D
         );
 
     color: white;
 }
-
 
 .footer-container {
 
@@ -1646,7 +1551,6 @@ a {
     gap: 45px;
 }
 
-
 .footer-brand {
 
     display: flex;
@@ -1656,7 +1560,6 @@ a {
     gap: 12px;
 }
 
-
 .footer-brand img {
 
     width: 45px;
@@ -1665,22 +1568,19 @@ a {
     object-fit: contain;
 }
 
-
 .footer-brand strong {
 
     font-size: 12px;
 }
 
-
 .footer-brand p {
 
-    color: #aaaaba;
+    color: #C5E2DF;
 
     font-size: 9px;
 
     margin-top: 5px;
 }
-
 
 .footer-address {
 
@@ -1693,22 +1593,19 @@ a {
     max-width: 400px;
 }
 
-
 .footer-address span {
 
     font-size: 18px;
 }
 
-
 .footer-address p {
 
-    color: #b8b8c5;
+    color: #C5E2DF;
 
     font-size: 10px;
 
     line-height: 1.7;
 }
-
 
 .footer-bottom {
 
@@ -1729,15 +1626,13 @@ a {
     gap: 20px;
 }
 
-
 .footer-bottom p,
 .footer-bottom span {
 
-    color: #8e8e9c;
+    color: #A9CECA;
 
     font-size: 9px;
 }
-
 
 
 /* =====================================================
@@ -1746,103 +1641,67 @@ a {
 
 @media (max-width: 950px) {
 
-
     .nav-menu {
-
         gap: 15px;
     }
 
-
     .nav-menu a {
-
         font-size: 9px;
     }
 
-
     .hero-container {
-
         grid-template-columns: 1fr;
-
         gap: 20px;
-
-        padding:
-            60px 0 70px;
+        padding: 60px 0 70px;
     }
 
-
     .hero {
-
         min-height: auto;
     }
 
-
     .hero-content {
-
         text-align: center;
-
         padding: 0;
     }
 
-
     .hero h1,
     .hero p {
-
         margin-left: auto;
         margin-right: auto;
     }
 
-
     .year-badge {
-
         text-align: left;
     }
 
-
     .hero-visual {
-
         width: min(600px, 100%);
-
         margin: auto;
-
         height: 330px;
     }
 
-
     .prestasi-card,
     .prestasi-card.prestasi-utama {
-
-        grid-template-columns:
-            40% 60%;
+        grid-template-columns: 40% 60%;
     }
-
 
     .prestasi-card.reverse {
-
-        grid-template-columns:
-            60% 40%;
+        grid-template-columns: 60% 40%;
     }
-
 
     .prestasi-content {
-
-        padding:
-            32px 28px;
+        padding: 32px 28px;
     }
 
-
     .prestasi-content h2 {
-
         font-size: 25px;
     }
 
-
     .achievement-list {
-
         grid-template-columns: 1fr;
     }
 
 }
-
 
 
 /* =====================================================
@@ -1851,377 +1710,249 @@ a {
 
 @media (max-width: 700px) {
 
-
     /* NAVBAR */
 
     .navbar {
-
         height: auto;
     }
 
-
     .nav-container {
-
         padding: 12px 0;
-
         flex-direction: column;
-
         gap: 10px;
     }
 
-
     .nav-menu {
-
         width: 100%;
-
         overflow-x: auto;
-
         justify-content: flex-start;
-
         gap: 19px;
-
         padding-bottom: 4px;
-
         scrollbar-width: none;
     }
 
-
     .nav-menu::-webkit-scrollbar {
-
         display: none;
     }
 
-
     .nav-menu a {
-
         white-space: nowrap;
-
         padding: 8px 0;
-
         font-size: 10px;
     }
 
-
     .nav-menu a.active::after {
-
         bottom: 0;
     }
-
 
 
     /* HERO */
 
     .hero-container {
-
         width: 90%;
-
-        padding:
-            50px 0 55px;
+        padding: 50px 0 55px;
     }
 
-
     .hero h1 {
-
         font-size: 35px;
     }
 
-
     .hero p {
-
         font-size: 13px;
     }
 
-
     .hero-visual {
-
         height: 270px;
     }
 
-
     .trophy-circle {
-
         width: 190px;
         height: 190px;
     }
 
-
     .trophy {
-
         font-size: 72px;
     }
 
-
     .trophy-circle::before {
-
         inset: -12px;
     }
 
-
     .floating-card {
-
         padding: 10px 13px;
-
         min-width: 105px;
     }
 
-
     .floating-card strong {
-
         font-size: 18px;
     }
 
-
     .floating-card span {
-
         font-size: 8px;
     }
 
-
     .card-one {
-
         left: 0;
         top: 25px;
     }
 
-
     .card-two {
-
         right: 0;
         bottom: 25px;
     }
 
-
     .hero-decoration {
-
         display: none;
     }
-
 
 
     /* INTRO */
 
     .intro {
-
-        padding:
-            65px 18px 45px;
+        padding: 65px 18px 45px;
     }
 
-
     .intro h2 {
-
         font-size: 30px;
     }
 
-
     .intro p {
-
         font-size: 12px;
     }
-
 
 
     /* PRESTASI */
 
     .prestasi-container {
-
         width: 92%;
-
         gap: 20px;
-
         padding-bottom: 70px;
     }
-
 
     .prestasi-card,
     .prestasi-card.prestasi-utama,
     .prestasi-card.reverse {
-
         display: flex;
-
         flex-direction: column;
-
         border-radius: 21px;
     }
 
-
     .prestasi-card.reverse
     .prestasi-image {
-
         order: initial;
     }
-
 
     .prestasi-card.reverse
     .prestasi-content {
-
         order: initial;
     }
 
-
     .prestasi-image {
-
         width: 100%;
-
         height: 220px;
-
         min-height: 220px;
-
         padding: 11px;
     }
 
-
     .prestasi-image img {
-
         border-radius: 15px;
     }
-
 
     .prestasi-image::after {
-
         inset: 11px;
-
         border-radius: 15px;
     }
 
-
     .prestasi-number {
-
         top: 20px;
         left: 20px;
-
         width: 35px;
         height: 35px;
-
         font-size: 10px;
     }
 
-
     .image-label {
-
         left: 20px;
         bottom: 20px;
-
-        padding:
-            8px 12px;
-
+        padding: 8px 12px;
         font-size: 8px;
     }
 
-
     .prestasi-content {
-
-        padding:
-            27px 22px 30px;
+        padding: 27px 22px 30px;
     }
 
-
     .prestasi-content h2 {
-
         font-size: 23px;
     }
 
-
     .prestasi-description {
-
         font-size: 11px;
     }
 
-
     .achievement-list {
-
-        grid-template-columns:
-            1fr;
-
+        grid-template-columns: 1fr;
         gap: 8px;
     }
 
-
     .achievement-item {
-
         padding: 9px;
     }
 
-
     .big-achievement {
-
         padding: 14px;
-
         gap: 13px;
     }
 
-
     .big-number,
     .flag-icon {
-
         width: 58px;
         height: 58px;
-
         border-radius: 15px;
     }
 
-
     .big-number {
-
         font-size: 32px;
     }
 
-
     .flag-icon {
-
         font-size: 30px;
     }
 
-
     .big-text strong {
-
         font-size: 14px;
     }
 
-
     .achievement-highlight p {
-
         font-size: 10px;
     }
-
 
 
     /* CLOSING */
 
     .closing {
-
-        padding:
-            70px 20px 80px;
+        padding: 70px 20px 80px;
     }
-
 
     .closing h2 {
-
         font-size: 32px;
     }
-
 
 
     /* FOOTER */
 
     .footer-container {
-
         flex-direction: column;
-
         align-items: flex-start;
-
         padding: 35px 0;
     }
 
-
     .footer-bottom {
-
         flex-direction: column;
-
         padding: 17px 0;
     }
 
 }
-
 
 
 /* =====================================================
@@ -2230,87 +1961,58 @@ a {
 
 @media (max-width: 420px) {
 
-
     .logo-text strong {
-
         font-size: 13px;
     }
 
-
     .logo-text span {
-
         font-size: 11px;
     }
 
-
     .logo-text small {
-
         font-size: 6px;
     }
 
-
     .hero h1 {
-
         font-size: 31px;
     }
 
-
     .hero-visual {
-
         height: 240px;
     }
 
-
     .trophy-circle {
-
         width: 165px;
         height: 165px;
     }
 
-
     .trophy {
-
         font-size: 62px;
     }
 
-
     .floating-card {
-
         min-width: 95px;
-
         padding: 8px 10px;
     }
 
-
     .prestasi-image {
-
         height: 190px;
-
         min-height: 190px;
     }
 
-
     .prestasi-content {
-
-        padding:
-            23px 19px 26px;
+        padding: 23px 19px 26px;
     }
 
-
     .prestasi-content h2 {
-
         font-size: 21px;
     }
 
-
     .prestasi-description {
-
         font-size: 10.5px;
     }
 
-
     .prestasi-footer span {
-
         font-size: 7px;
     }
 

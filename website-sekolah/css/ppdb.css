@@ -1,3 +1,4 @@
+
 /* =====================================================
    RESET
 ===================================================== */
@@ -14,8 +15,8 @@ html {
 
 body {
     font-family: "DM Sans", sans-serif;
-    color: #482235;
-    background: #fff8fc;
+    color: #244744;
+    background: #F7FCFB;
     line-height: 1.7;
 }
 
@@ -54,7 +55,7 @@ button {
     z-index: 1000;
     background: rgba(255, 255, 255, 0.96);
     backdrop-filter: blur(15px);
-    border-bottom: 1px solid #f5d5e6;
+    border-bottom: 1px solid #D5E9E6;
 }
 
 .nav-container {
@@ -88,12 +89,12 @@ button {
 
 .logo-text strong {
     font-size: 15px;
-    color: #482235;
+    color: #244744;
 }
 
 .logo-text span {
     font-size: 12px;
-    color: #d94686;
+    color: #329F98;
     font-weight: 700;
     letter-spacing: 2px;
 }
@@ -112,13 +113,13 @@ button {
 
 .nav-menu a:hover,
 .nav-menu a.active {
-    color: #d94686;
+    color: #329F98;
 }
 
 .menu-toggle {
     display: none;
     border: none;
-    background: #d94686;
+    background: #329F98;
     color: white;
     width: 42px;
     height: 42px;
@@ -145,9 +146,9 @@ button {
     background:
         linear-gradient(
             135deg,
-            #8e285a,
-            #d94686,
-            #f58fbc
+            #247A75,
+            #329F98,
+            #75D7CE
         );
 }
 
@@ -201,7 +202,7 @@ button {
 
 .hero-content h1 span {
     display: block;
-    color: #ffe1ef;
+    color: #DDF7F4;
 }
 
 .hero-divider {
@@ -222,7 +223,7 @@ button {
 
 .hero-divider i {
     font-style: normal;
-    color: #ffe4ef;
+    color: #DDF7F4;
 }
 
 .hero-content p {
@@ -244,7 +245,7 @@ button {
 }
 
 .section-label {
-    color: #d94686;
+    color: #329F98;
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -263,14 +264,14 @@ button {
 .ppdb-intro h2 span,
 .section-heading h2 span {
     display: block;
-    color: #d94686;
+    color: #329F98;
 }
 
 .ppdb-intro p {
     max-width: 720px;
     margin: 18px auto 0;
 
-    color: #775b69;
+    color: #607B78;
 }
 
 
@@ -296,14 +297,14 @@ button {
     background:
         linear-gradient(
             135deg,
-            #d94686,
-            #a72d68
+            #329F98,
+            #247A75
         );
 
     color: white;
 
     box-shadow:
-        0 20px 45px rgba(217,70,134,.22);
+        0 20px 45px rgba(50,159,152,.22);
 
     overflow: hidden;
 }
@@ -356,7 +357,7 @@ button {
 }
 
 .free-text h2 strong {
-    color: #ffe3ef;
+    color: #DDF7F4;
 }
 
 .free-text p {
@@ -378,7 +379,7 @@ button {
     border-radius: 50%;
 
     background: white;
-    color: #d94686;
+    color: #329F98;
 
     box-shadow: 0 10px 25px rgba(0,0,0,.12);
 }
@@ -409,7 +410,7 @@ button {
 
 .section-heading p {
     margin-top: 12px;
-    color: #775b69;
+    color: #607B78;
 }
 
 .brochure-grid {
@@ -421,14 +422,14 @@ button {
 .brochure-card {
     background: white;
 
-    border: 1px solid #f1d8e5;
+    border: 1px solid #D5E9E6;
 
     border-radius: 28px;
 
     padding: 22px;
 
     box-shadow:
-        0 15px 40px rgba(88,30,57,.07);
+        0 15px 40px rgba(36,122,117,.07);
 
     transition: .35s;
 }
@@ -437,7 +438,7 @@ button {
     transform: translateY(-7px);
 
     box-shadow:
-        0 25px 55px rgba(88,30,57,.12);
+        0 25px 55px rgba(36,122,117,.12);
 }
 
 .brochure-header {
@@ -458,13 +459,13 @@ button {
 
     border-radius: 17px;
 
-    background: #ffe7f1;
+    background: #E5F7F5;
 
     font-size: 27px;
 }
 
 .program-number {
-    color: #d94686;
+    color: #329F98;
 
     font-size: 10px;
     font-weight: 800;
@@ -474,12 +475,12 @@ button {
 .brochure-header h3 {
     font-family: "Playfair Display", serif;
     font-size: 25px;
-    color: #482235;
+    color: #244744;
     line-height: 1.2;
 }
 
 .brochure-header p {
-    color: #92727f;
+    color: #607B78;
     font-size: 13px;
 }
 
@@ -491,7 +492,7 @@ button {
 .brochure-image {
     position: relative;
 
-    background: #f7edf2;
+    background: #F4FAF9;
 
     border-radius: 20px;
 
@@ -526,7 +527,7 @@ button {
 
     border-radius: 30px;
 
-    background: rgba(72,34,53,.82);
+    background: rgba(36,71,68,.82);
 
     color: white;
 
@@ -564,7 +565,7 @@ button {
 
     border-radius: 50%;
 
-    background: #d94686;
+    background: #329F98;
 
     color: white;
 
@@ -573,7 +574,7 @@ button {
 }
 
 .info-item p {
-    color: #705665;
+    color: #607B78;
     font-size: 13px;
 }
 
@@ -591,7 +592,7 @@ button {
 
     border-radius: 14px;
 
-    background: #d94686;
+    background: #329F98;
 
     color: white;
 
@@ -613,7 +614,7 @@ button {
 }
 
 .brochure-button:hover {
-    background: #b83270;
+    background: #247A75;
 }
 
 .brochure-button:hover span {
@@ -638,9 +639,9 @@ button {
 
     border-radius: 24px;
 
-    background: #fff0f6;
+    background: #E5F7F5;
 
-    border: 1px solid #f5d4e4;
+    border: 1px solid #D5E9E6;
 }
 
 .contact-icon {
@@ -665,7 +666,7 @@ button {
 }
 
 .contact-content span {
-    color: #d94686;
+    color: #329F98;
 
     font-size: 10px;
     font-weight: 800;
@@ -678,7 +679,7 @@ button {
 }
 
 .contact-content p {
-    color: #765867;
+    color: #607B78;
     font-size: 13px;
 }
 
@@ -687,7 +688,7 @@ button {
 
     border-radius: 12px;
 
-    background: #d94686;
+    background: #329F98;
 
     color: white;
 
@@ -701,7 +702,7 @@ button {
 ===================================================== */
 
 .footer {
-    background: #351b29;
+    background: #173F3D;
     color: white;
 }
 
@@ -737,7 +738,7 @@ button {
 }
 
 .footer-logo span {
-    color: #f58fbc;
+    color: #75D7CE;
 
     font-size: 11px;
     font-weight: 700;
@@ -748,18 +749,18 @@ button {
 .footer-brand > p {
     margin-top: 15px;
 
-    color: #dcbecb;
+    color: #C5E2DF;
 
     font-size: 13px;
 }
 
 .footer-info h4 {
-    color: #f58fbc;
+    color: #75D7CE;
     margin-bottom: 12px;
 }
 
 .footer-info p {
-    color: #dcbecb;
+    color: #C5E2DF;
 
     font-size: 13px;
 
@@ -773,7 +774,7 @@ button {
 
     padding: 20px;
 
-    color: #c9aeba;
+    color: #A9CECA;
 
     font-size: 12px;
 }
@@ -795,7 +796,7 @@ button {
 
     padding: 30px;
 
-    background: rgba(25,12,19,.92);
+    background: rgba(15,35,33,.92);
 
     backdrop-filter: blur(8px);
 }
@@ -828,7 +829,7 @@ button {
     border-radius: 50%;
 
     background: white;
-    color: #d94686;
+    color: #329F98;
 
     font-size: 32px;
     line-height: 1;
@@ -896,7 +897,7 @@ button {
     .nav-menu a {
         padding: 12px 10px;
 
-        border-bottom: 1px solid #f5e4ec;
+        border-bottom: 1px solid #D5E9E6;
 
         font-size: 14px;
     }

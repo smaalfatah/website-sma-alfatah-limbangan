@@ -2011,3 +2011,260 @@ button {
             center;
     }
 }
+
+/* =====================================================
+   ROOT - TEMA TURQUOISE WATERFALL
+===================================================== */
+
+:root {
+    --pink: #75D7CE;
+    --pink-dark: #329F98;
+    --pink-light: #E5F7F5;
+    --pink-soft: #F4FAF9;
+
+    --text: #244744;
+    --text-light: #607B78;
+
+    --white: #ffffff;
+
+    --border: rgba(50, 159, 152, .12);
+
+    --shadow:
+        0 12px 35px rgba(36, 122, 117, .08);
+
+    --shadow-hover:
+        0 20px 50px rgba(36, 122, 117, .14);
+}
+
+
+/* =====================================================
+   WARNA NAVBAR
+===================================================== */
+
+.navbar {
+    border-bottom: 1px solid rgba(50, 159, 152, .10);
+}
+
+.logo-text strong {
+    color: var(--pink-dark);
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    color: var(--pink-dark);
+}
+
+.menu-toggle {
+    background: var(--pink-light);
+    color: var(--pink-dark);
+}
+
+.menu-toggle:hover {
+    background: #DDF7F4;
+}
+
+
+/* =====================================================
+   HERO OVERLAY TURQUOISE
+===================================================== */
+
+.hero-overlay {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(20, 48, 46, .88) 0%,
+            rgba(36, 122, 117, .76) 38%,
+            rgba(50, 159, 152, .55) 100%
+        );
+}
+
+.hero-overlay::after {
+    background:
+        linear-gradient(
+            135deg,
+            rgba(36, 122, 117, .35),
+            transparent 55%,
+            rgba(117, 215, 206, .28)
+        );
+}
+
+.hero-label {
+    border-left-color: var(--pink);
+}
+
+.hero-content h1 span {
+    color: #A6E8E1;
+}
+
+.hero-divider i {
+    color: #A6E8E1;
+}
+
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.section-label {
+    color: var(--pink-dark);
+}
+
+.announcement-intro h2 span {
+    color: var(--pink-dark);
+}
+
+
+/* =====================================================
+   ANNOUNCEMENT SECTION
+===================================================== */
+
+.announcement-section {
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff 0%,
+            #F4FAF9 100%
+        );
+}
+
+
+/* =====================================================
+   ANNOUNCEMENT CARD
+===================================================== */
+
+.announcement-card::before {
+    background: var(--pink-light);
+}
+
+.card-icon {
+    background: var(--pink-light);
+
+    box-shadow:
+        0 8px 20px rgba(50, 159, 152, .10);
+}
+
+.card-number {
+    color: rgba(50, 159, 152, .10);
+}
+
+.card-category {
+    color: var(--pink-dark);
+}
+
+
+/* =====================================================
+   PPDB OPTIONS
+===================================================== */
+
+.ppdb-option {
+    border-color: rgba(50, 159, 152, .10);
+    background: #F4FAF9;
+}
+
+.ppdb-option:hover {
+    border-color: rgba(50, 159, 152, .22);
+}
+
+
+/* =====================================================
+   MINI INFO
+===================================================== */
+
+.mini-info div {
+    background: #F4FAF9;
+}
+
+
+/* =====================================================
+   HOLIDAY BOX
+===================================================== */
+
+.holiday-box {
+    background:
+        linear-gradient(
+            135deg,
+            #E5F7F5,
+            #F7FCFB
+        );
+
+    border-color: rgba(50, 159, 152, .12);
+}
+
+
+/* =====================================================
+   LATEST LIST
+===================================================== */
+
+.latest-item {
+    background: #F4FAF9;
+}
+
+.latest-item span {
+    background: var(--pink-dark);
+    color: #ffffff;
+}
+
+
+/* =====================================================
+   ANNOUNCEMENT BUTTON
+===================================================== */
+
+.announcement-button {
+    background: var(--pink-dark);
+    box-shadow: 0 8px 20px rgba(50, 159, 152, .18);
+}
+
+.announcement-button:hover {
+    background: #247A75;
+
+    box-shadow:
+        0 12px 25px rgba(36, 122, 117, .23);
+}
+
+
+/* =====================================================
+   CTA TURQUOISE
+===================================================== */
+
+.announcement-cta {
+    background:
+        linear-gradient(
+            135deg,
+            #329F98,
+            #247A75
+        );
+
+    color: #ffffff;
+}
+
+.cta-button {
+    color: #247A75;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.footer {
+    background: #173F3D;
+    color: #ffffff;
+}
+
+.footer-bottom {
+    border-top:
+        1px solid rgba(255,255,255,.12);
+}
+
+
+/* =====================================================
+   MOBILE MENU
+===================================================== */
+
+@media (max-width: 850px) {
+
+    .nav-menu a:hover,
+    .nav-menu a.active {
+        background: var(--pink-light);
+    }
+}

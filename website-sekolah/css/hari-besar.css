@@ -1,3 +1,4 @@
+
 /* =====================================================
    RESET
 ===================================================== */
@@ -14,8 +15,8 @@ html {
 
 body {
     font-family: "DM Sans", sans-serif;
-    color: #482235;
-    background: #fff9fc;
+    color: #1F4542;
+    background: #F7FCFB;
     line-height: 1.7;
 }
 
@@ -52,7 +53,7 @@ button {
 
     backdrop-filter: blur(15px);
 
-    border-bottom: 1px solid #f4d8e6;
+    border-bottom: 1px solid #D7EFEC;
 }
 
 .nav-container {
@@ -92,7 +93,7 @@ button {
 }
 
 .logo-text span {
-    color: #d94686;
+    color: #329F98;
 
     font-size: 11px;
     font-weight: 800;
@@ -115,7 +116,7 @@ button {
 
 .nav-menu a:hover,
 .nav-menu a.active {
-    color: #d94686;
+    color: #329F98;
 }
 
 .menu-toggle {
@@ -128,7 +129,7 @@ button {
 
     border-radius: 12px;
 
-    background: #d94686;
+    background: #329F98;
     color: white;
 
     font-size: 22px;
@@ -157,9 +158,9 @@ button {
     background:
         linear-gradient(
             135deg,
-            #8c2859,
-            #d94686,
-            #f58fbc
+            #247A75,
+            #329F98,
+            #75D7CE
         );
 }
 
@@ -263,7 +264,7 @@ button {
 .hero-content h1 span {
     display: block;
 
-    color: #ffe1ef;
+    color: #DDF8F5;
 }
 
 .hero-divider {
@@ -286,7 +287,7 @@ button {
 .hero-divider i {
     font-style: normal;
 
-    color: #ffe1ef;
+    color: #DDF8F5;
 }
 
 .hero-content p {
@@ -311,7 +312,7 @@ button {
 }
 
 .section-label {
-    color: #d94686;
+    color: #329F98;
 
     font-size: 11px;
     font-weight: 800;
@@ -332,7 +333,7 @@ button {
 .intro h2 span {
     display: block;
 
-    color: #d94686;
+    color: #329F98;
 }
 
 .intro > .container > p {
@@ -340,7 +341,7 @@ button {
 
     margin: 18px auto;
 
-    color: #775c6a;
+    color: #587773;
 }
 
 
@@ -361,9 +362,9 @@ button {
 
     border-radius: 18px;
 
-    background: #fff0f6;
+    background: #E5F7F5;
 
-    border: 1px solid #f4d4e3;
+    border: 1px solid #C6EAE6;
 
     text-align: left;
 }
@@ -393,7 +394,7 @@ button {
 }
 
 .academic-period span {
-    color: #d94686;
+    color: #329F98;
 
     font-size: 12px;
 }
@@ -417,7 +418,7 @@ button {
 }
 
 .filter-btn {
-    border: 1px solid #efd2df;
+    border: 1px solid #C6EAE6;
 
     padding: 10px 17px;
 
@@ -425,7 +426,7 @@ button {
 
     background: white;
 
-    color: #725564;
+    color: #587773;
 
     font-size: 12px;
 
@@ -438,9 +439,9 @@ button {
 
 .filter-btn:hover,
 .filter-btn.active {
-    background: #d94686;
+    background: #329F98;
 
-    border-color: #d94686;
+    border-color: #329F98;
 
     color: white;
 
@@ -482,7 +483,7 @@ button {
 
     border-radius: 18px;
 
-    background: #d94686;
+    background: #329F98;
 
     color: white;
 
@@ -491,11 +492,11 @@ button {
     font-weight: 800;
 
     box-shadow:
-        0 10px 25px rgba(217,70,134,.18);
+        0 10px 25px rgba(50,159,152,.18);
 }
 
 .month-title span {
-    color: #d94686;
+    color: #329F98;
 
     font-size: 10px;
 
@@ -532,7 +533,7 @@ button {
 
     padding-left: 45px;
 
-    border-left: 2px solid #f1cbdc;
+    border-left: 2px solid #C6EAE6;
 }
 
 
@@ -557,10 +558,10 @@ button {
 
     background: white;
 
-    border: 1px solid #f1d9e4;
+    border: 1px solid #D7EFEC;
 
     box-shadow:
-        0 10px 30px rgba(75,30,55,.05);
+        0 10px 30px rgba(31,69,66,.05);
 
     transition: .35s;
 
@@ -579,19 +580,19 @@ button {
 
     border-radius: 50%;
 
-    background: #d94686;
+    background: #329F98;
 
-    border: 4px solid #fff9fc;
+    border: 4px solid #F7FCFB;
 
     box-shadow:
-        0 0 0 2px #efbfd4;
+        0 0 0 2px #BDEDE8;
 }
 
 .event-card:hover {
     transform: translateX(7px);
 
     box-shadow:
-        0 18px 40px rgba(75,30,55,.1);
+        0 18px 40px rgba(31,69,66,.1);
 }
 
 
@@ -611,9 +612,9 @@ button {
 
     border-radius: 17px;
 
-    background: #fff0f6;
+    background: #E5F7F5;
 
-    color: #d94686;
+    color: #329F98;
 }
 
 .date-box strong {
@@ -647,9 +648,9 @@ button {
 
     border-radius: 16px;
 
-    background: #fff7fa;
+    background: #F0FAF9;
 
-    border: 1px solid #f4dbe6;
+    border: 1px solid #D7EFEC;
 
     font-size: 25px;
 }
@@ -674,8 +675,8 @@ button {
 }
 
 .event-category.nasional {
-    background: #fff0f5;
-    color: #d94686;
+    background: #E5F7F5;
+    color: #329F98;
 }
 
 .event-category.keagamaan {
@@ -704,7 +705,7 @@ button {
 }
 
 .event-info p {
-    color: #755a68;
+    color: #587773;
 
     font-size: 12px;
 
@@ -731,9 +732,9 @@ button {
 
     border-radius: 20px;
 
-    background: #fff4f8;
+    background: #EAF8F6;
 
-    border: 1px solid #f2d7e3;
+    border: 1px solid #C6EAE6;
 }
 
 .note-icon {
@@ -758,13 +759,13 @@ button {
 
     margin-bottom: 4px;
 
-    color: #d94686;
+    color: #329F98;
 
     font-size: 14px;
 }
 
 .note-box p {
-    color: #775c6a;
+    color: #587773;
 
     font-size: 12px;
 }
@@ -780,8 +781,8 @@ button {
     background:
         linear-gradient(
             135deg,
-            #d94686,
-            #a72d68
+            #329F98,
+            #247A75
         );
 
     color: white;
@@ -808,7 +809,7 @@ button {
 .cta h2 strong {
     display: block;
 
-    color: #ffe1ed;
+    color: #DDF8F5;
 }
 
 .cta p {
@@ -830,7 +831,7 @@ button {
 
     background: white;
 
-    color: #d94686;
+    color: #247A75;
 
     font-size: 13px;
 
@@ -852,7 +853,7 @@ button {
 ===================================================== */
 
 .footer {
-    background: #351b29;
+    background: #173B39;
 
     color: white;
 }
@@ -893,7 +894,7 @@ button {
 }
 
 .footer-logo span {
-    color: #f58fbc;
+    color: #75D7CE;
 
     font-size: 11px;
 
@@ -905,19 +906,19 @@ button {
 .footer-brand > p {
     margin-top: 15px;
 
-    color: #dcbecb;
+    color: #B9D9D5;
 
     font-size: 13px;
 }
 
 .footer-info h4 {
-    color: #f58fbc;
+    color: #75D7CE;
 
     margin-bottom: 12px;
 }
 
 .footer-info p {
-    color: #dcbecb;
+    color: #B9D9D5;
 
     font-size: 13px;
 
@@ -931,7 +932,7 @@ button {
 
     text-align: center;
 
-    color: #c9aeba;
+    color: #A9C8C4;
 
     font-size: 12px;
 }
@@ -1017,7 +1018,7 @@ button {
     .nav-menu a {
         padding: 12px 10px;
 
-        border-bottom: 1px solid #f5e4ec;
+        border-bottom: 1px solid #D7EFEC;
 
         font-size: 14px;
     }

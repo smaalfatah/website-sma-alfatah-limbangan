@@ -37,8 +37,8 @@ section {
 
 :root {
 
-    --pink: #d94f8a;
-    --pink-dark: #b9366e;
+    --pink: #329F98;
+    --pink-dark: #247A75;
     --pink-light: #fce8f1;
 
     --gray-dark: #292a30;
@@ -252,7 +252,7 @@ section {
             90deg,
             rgba(30, 30, 35, 0.88) 0%,
             rgba(30, 30, 35, 0.68) 48%,
-            rgba(217, 79, 138, 0.38) 100%
+            rgba(50, 159, 152, 0.38) 100%
         );
 }
 
@@ -303,7 +303,7 @@ section {
 .hero-content h1 strong {
     display: block;
 
-    color: #f7a6c7;
+    color: #BDEDE8;
 
     font-weight: 800;
 }
@@ -358,7 +358,7 @@ section {
 
     color: white;
 
-    box-shadow: 0 10px 25px rgba(217, 79, 138, 0.3);
+    box-shadow: 0 10px 25px rgba(50, 159, 152, 0.3);
 }
 
 .btn-primary:hover {
@@ -778,15 +778,15 @@ section {
     background:
         linear-gradient(
             135deg,
-            #d94f8a 0%,
-            #c94078 55%,
-            #b9366e 100%
+            #329F98 0%,
+            #278C85 55%,
+            #247A75 100%
         );
 
     color: white;
 
     box-shadow:
-        0 20px 55px rgba(185, 54, 110, 0.22);
+        0 20px 55px rgba(36, 122, 117, 0.22);
 
     margin-bottom: 65px;
 }
@@ -987,7 +987,7 @@ section {
     font-size: 20px;
 
     box-shadow:
-        0 8px 20px rgba(217, 79, 138, 0.10);
+        0 8px 20px rgba(50, 159, 152, 0.10);
 }
 
 .mission-title span {
@@ -1064,7 +1064,7 @@ section {
 .mission-item:hover {
     transform: translateY(-6px);
 
-    border-color: rgba(217, 79, 138, 0.25);
+    border-color: rgba(50, 159, 152, 0.25);
 
     box-shadow:
         0 18px 40px rgba(35, 35, 45, 0.10);
@@ -1316,7 +1316,7 @@ section {
 .teacher-section .section-label {
     display: inline-block;
     margin-bottom: 12px;
-    color: #d94686;
+    color: #329F98;
     font-size: 13px;
     font-weight: 800;
     letter-spacing: 3px;
@@ -1330,7 +1330,7 @@ section {
 }
 
 .teacher-section .section-heading h2 span {
-    color: #d94686;
+    color: #329F98;
 }
 
 .teacher-section .section-heading p {
@@ -1358,7 +1358,7 @@ section {
     align-items: center;
     gap: 22px;
     padding: 20px;
-    border: 1px solid #eee8ec;
+    border: 1px solid #E5EFEE;
     border-radius: 20px;
     background: #fff;
     transition: .3s ease;
@@ -1366,7 +1366,7 @@ section {
 
 .leader:hover {
     transform: translateY(-5px);
-    box-shadow: 0 18px 45px rgba(217, 70, 134, .10);
+    box-shadow: 0 18px 45px rgba(50, 159, 152, .10);
 }
 
 .leader-img {
@@ -1375,7 +1375,7 @@ section {
     flex-shrink: 0;
     overflow: hidden;
     border-radius: 15px;
-    background: #f7f3f5;
+    background: #F0F8F7;
 }
 
 .leader-img img {
@@ -1385,7 +1385,7 @@ section {
 }
 
 .leader-text span {
-    color: #d94686;
+    color: #329F98;
     font-size: 10px;
     font-weight: 800;
     letter-spacing: 1.3px;
@@ -1421,7 +1421,7 @@ section {
 }
 
 .category-header span {
-    color: #d94686;
+    color: #329F98;
     font-size: 14px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -1431,7 +1431,7 @@ section {
 .category-header div {
     width: 100%;
     height: 1px;
-    background: #eee5e9;
+    background: #E5EFEE;
 }
 
 
@@ -1510,7 +1510,7 @@ section {
 }
 
 .photo-label small {
-    color: #d94686;
+    color: #329F98;
     font-size: 11px;
 }
 
@@ -1532,11 +1532,11 @@ section {
 
     padding: 16px 0;
 
-    border-bottom: 1px solid #eee8ec;
+    border-bottom: 1px solid #E5EFEE;
 }
 
 .teacher-name:first-child {
-    border-top: 1px solid #eee8ec;
+    border-top: 1px solid #E5EFEE;
 }
 
 
@@ -1546,7 +1546,7 @@ section {
     width: 35px;
     flex-shrink: 0;
 
-    color: #d94686;
+    color: #329F98;
     font-size: 13px;
     font-weight: 800;
 }
@@ -1723,8 +1723,8 @@ section {
     background:
         linear-gradient(
             145deg,
-            #d94f8a,
-            #b9366e
+            #329F98,
+            #247A75
         );
 
     color: white;
@@ -2203,7 +2203,7 @@ footer {
 
 .footer-address span,
 .footer-social > span {
-    color: #f58bb5;
+    color: #A6E8E1;
 
     font-size: 9px;
 
@@ -2304,7 +2304,7 @@ footer {
 
     font-size: 20px;
 
-    box-shadow: 0 8px 25px rgba(217, 79, 138, 0.3);
+    box-shadow: 0 8px 25px rgba(50, 159, 152, 0.3);
 
     transition: 0.3s;
 

@@ -1,3 +1,4 @@
+
 /* =====================================================
    RESET
 ===================================================== */
@@ -14,8 +15,8 @@ html {
 
 body {
     font-family: "DM Sans", sans-serif;
-    color: #482235;
-    background: #fff9fc;
+    color: #1F4542;
+    background: #F7FCFB;
     line-height: 1.7;
 }
 
@@ -48,7 +49,7 @@ a {
 
     backdrop-filter: blur(15px);
 
-    border-bottom: 1px solid #f4d8e6;
+    border-bottom: 1px solid #D7EFEC;
 }
 
 .nav-container {
@@ -87,7 +88,7 @@ a {
 }
 
 .logo-text span {
-    color: #d94686;
+    color: #329F98;
 
     font-size: 11px;
     font-weight: 800;
@@ -110,7 +111,7 @@ a {
 
 .nav-menu a:hover,
 .nav-menu a.active {
-    color: #d94686;
+    color: #329F98;
 }
 
 .menu-toggle {
@@ -122,7 +123,7 @@ a {
     border: none;
     border-radius: 12px;
 
-    background: #d94686;
+    background: #329F98;
     color: white;
 
     font-size: 22px;
@@ -151,9 +152,9 @@ a {
     background:
         linear-gradient(
             135deg,
-            #8c2859,
-            #d94686,
-            #f58fbc
+            #247A75,
+            #329F98,
+            #75D7CE
         );
 }
 
@@ -257,7 +258,7 @@ a {
 .hero-content h1 span {
     display: block;
 
-    color: #ffe1ef;
+    color: #DDF8F5;
 }
 
 .hero-divider {
@@ -279,7 +280,7 @@ a {
 
 .hero-divider i {
     font-style: normal;
-    color: #ffe1ef;
+    color: #DDF8F5;
 }
 
 .hero-content p {
@@ -310,7 +311,7 @@ a {
 }
 
 .section-heading > span {
-    color: #d94686;
+    color: #329F98;
 
     font-size: 10px;
 
@@ -332,13 +333,13 @@ a {
 .section-heading h2 strong {
     display: block;
 
-    color: #d94686;
+    color: #329F98;
 }
 
 .section-heading p {
     margin-top: 12px;
 
-    color: #765968;
+    color: #587773;
 
     font-size: 13px;
 }
@@ -367,10 +368,10 @@ a {
 
     background: white;
 
-    border: 1px solid #f0d9e4;
+    border: 1px solid #D7EFEC;
 
     box-shadow:
-        0 15px 40px rgba(75,30,55,.06);
+        0 15px 40px rgba(31,69,66,.06);
 
     transition: .3s;
 }
@@ -379,7 +380,7 @@ a {
     transform: translateY(-4px);
 
     box-shadow:
-        0 20px 45px rgba(75,30,55,.1);
+        0 20px 45px rgba(31,69,66,.1);
 }
 
 
@@ -399,9 +400,9 @@ a {
 
     border-radius: 19px;
 
-    background: #fff0f6;
+    background: #E5F7F5;
 
-    color: #d94686;
+    color: #329F98;
 }
 
 .info-date strong {
@@ -425,7 +426,7 @@ a {
 .info-date small {
     font-size: 9px;
 
-    color: #8c6d7b;
+    color: #66847F;
 }
 
 .info-date.normal {
@@ -449,9 +450,9 @@ a {
 
     border-radius: 18px;
 
-    background: #fff6fa;
+    background: #F0FAF9;
 
-    border: 1px solid #f3dce7;
+    border: 1px solid #D7EFEC;
 
     font-size: 27px;
 }
@@ -482,9 +483,9 @@ a {
 }
 
 .info-label.important {
-    background: #fff0f5;
+    background: #E5F7F5;
 
-    color: #d94686;
+    color: #329F98;
 }
 
 .info-label.normal-label {
@@ -506,7 +507,7 @@ a {
 .info-content h4 {
     margin-top: 3px;
 
-    color: #d94686;
+    color: #329F98;
 
     font-size: 14px;
 }
@@ -514,13 +515,13 @@ a {
 .info-content > p {
     margin-top: 12px;
 
-    color: #715665;
+    color: #587773;
 
     font-size: 13px;
 }
 
 .info-content > p strong {
-    color: #d94686;
+    color: #329F98;
 }
 
 
@@ -543,15 +544,15 @@ a {
 
     border-radius: 14px;
 
-    background: #fff8fb;
+    background: #F0FAF9;
 
-    border: 1px solid #f4e0e9;
+    border: 1px solid #D7EFEC;
 }
 
 .info-detail span {
     display: block;
 
-    color: #8d7280;
+    color: #66847F;
 
     font-size: 9px;
 
@@ -563,7 +564,7 @@ a {
 
     margin-top: 3px;
 
-    color: #482235;
+    color: #1F4542;
 
     font-size: 11px;
 }
@@ -586,9 +587,9 @@ a {
 
     border-radius: 15px;
 
-    background: #fff5f9;
+    background: #EAF8F6;
 
-    border-left: 4px solid #d94686;
+    border-left: 4px solid #329F98;
 }
 
 .announcement-box > span {
@@ -596,7 +597,7 @@ a {
 }
 
 .announcement-box p {
-    color: #755968;
+    color: #587773;
 
     font-size: 11px;
 
@@ -687,7 +688,7 @@ a {
 
     border-radius: 19px;
 
-    background: #d94686;
+    background: #329F98;
 
     color: white;
 
@@ -698,11 +699,11 @@ a {
     letter-spacing: 1px;
 
     box-shadow:
-        0 10px 25px rgba(217,70,134,.18);
+        0 10px 25px rgba(50,159,152,.18);
 }
 
 .october-heading > div:last-child > span {
-    color: #d94686;
+    color: #329F98;
 
     font-size: 9px;
 
@@ -722,7 +723,7 @@ a {
 }
 
 .october-heading h2 strong {
-    color: #d94686;
+    color: #329F98;
 }
 
 
@@ -749,13 +750,13 @@ a {
         linear-gradient(
             135deg,
             #fff,
-            #fff4f8
+            #EAF8F6
         );
 
-    border: 1px solid #efd4e1;
+    border: 1px solid #C6EAE6;
 
     box-shadow:
-        0 18px 45px rgba(75,30,55,.07);
+        0 18px 45px rgba(31,69,66,.07);
 }
 
 .coming-decoration {
@@ -764,7 +765,7 @@ a {
     right: 20px;
     top: 5px;
 
-    color: #f4c2d8;
+    color: #BDEDE8;
 
     font-size: 80px;
 }
@@ -782,14 +783,14 @@ a {
 
     border-radius: 24px;
 
-    background: #d94686;
+    background: #329F98;
 
     color: white;
 
     font-size: 35px;
 
     box-shadow:
-        0 12px 30px rgba(217,70,134,.2);
+        0 12px 30px rgba(50,159,152,.2);
 }
 
 .coming-content {
@@ -804,9 +805,9 @@ a {
 
     border-radius: 50px;
 
-    background: #ffe7f1;
+    background: #DDF8F5;
 
-    color: #d94686;
+    color: #247A75;
 
     font-size: 8px;
 
@@ -830,7 +831,7 @@ a {
 
     margin-top: 9px;
 
-    color: #745968;
+    color: #587773;
 
     font-size: 13px;
 }
@@ -865,7 +866,7 @@ a {
 
     background: white;
 
-    border: 1px solid #f0dce5;
+    border: 1px solid #D7EFEC;
 
     transition: .3s;
 }
@@ -873,7 +874,7 @@ a {
 .agenda-item:hover {
     transform: translateX(5px);
 
-    border-color: #e8b6cb;
+    border-color: #75D7CE;
 }
 
 .agenda-icon {
@@ -886,13 +887,13 @@ a {
 
     border-radius: 14px;
 
-    background: #fff0f6;
+    background: #E5F7F5;
 
     font-size: 22px;
 }
 
 .agenda-item span {
-    color: #d94686;
+    color: #329F98;
 
     font-size: 8px;
 
@@ -910,7 +911,7 @@ a {
 .agenda-item p {
     margin-top: 2px;
 
-    color: #806976;
+    color: #66847F;
 
     font-size: 10px;
 
@@ -922,9 +923,9 @@ a {
 
     border-radius: 50px;
 
-    background: #fff0f6;
+    background: #E5F7F5;
 
-    color: #d94686;
+    color: #329F98;
 
     font-size: 8px !important;
 
@@ -949,7 +950,7 @@ a {
 
     border-radius: 15px;
 
-    background: #fff0f6;
+    background: #EAF8F6;
 }
 
 .coming-footer > span {
@@ -957,13 +958,13 @@ a {
 }
 
 .coming-footer p {
-    color: #755968;
+    color: #587773;
 
     font-size: 11px;
 }
 
 .coming-footer strong {
-    color: #d94686;
+    color: #329F98;
 }
 
 
@@ -977,8 +978,8 @@ a {
     background:
         linear-gradient(
             135deg,
-            #d94686,
-            #a72d68
+            #329F98,
+            #247A75
         );
 
     color: white;
@@ -1005,7 +1006,7 @@ a {
 .cta h2 strong {
     display: block;
 
-    color: #ffe1ed;
+    color: #DDF8F5;
 }
 
 .cta p {
@@ -1025,7 +1026,7 @@ a {
 
     background: white;
 
-    color: #d94686;
+    color: #247A75;
 
     font-size: 13px;
 
@@ -1044,7 +1045,7 @@ a {
 ===================================================== */
 
 .footer {
-    background: #351b29;
+    background: #173B39;
 
     color: white;
 }
@@ -1085,7 +1086,7 @@ a {
 }
 
 .footer-logo span {
-    color: #f58fbc;
+    color: #75D7CE;
 
     font-size: 11px;
 
@@ -1097,19 +1098,19 @@ a {
 .footer-brand > p {
     margin-top: 15px;
 
-    color: #dcbecb;
+    color: #B9D9D5;
 
     font-size: 13px;
 }
 
 .footer-info h4 {
-    color: #f58fbc;
+    color: #75D7CE;
 
     margin-bottom: 12px;
 }
 
 .footer-info p {
-    color: #dcbecb;
+    color: #B9D9D5;
 
     font-size: 13px;
 
@@ -1123,7 +1124,7 @@ a {
 
     text-align: center;
 
-    color: #c9aeba;
+    color: #A9C8C4;
 
     font-size: 12px;
 }
@@ -1190,7 +1191,7 @@ a {
     .nav-menu a {
         padding: 12px 10px;
 
-        border-bottom: 1px solid #f5e4ec;
+        border-bottom: 1px solid #D7EFEC;
 
         font-size: 14px;
     }
@@ -1302,4 +1303,197 @@ a {
         font-size: 24px;
     }
 
+}
+
+
+/* =====================================================
+   INFORMASI TERKINI - DESAIN SPMB
+   TEMA TURQUOISE SMA ALFATAH LIMBANGAN
+===================================================== */
+
+.latest-section {
+    padding: 75px 0 90px;
+    background: #F7FCFB;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading > span {
+    color: #329F98;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    margin-top: 12px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 43px);
+    color: #1F4542;
+}
+
+.section-heading h2 strong {
+    color: #329F98;
+}
+
+.section-heading p {
+    color: #587773;
+    margin-top: 12px;
+}
+
+/* KARTU INFORMASI */
+
+.info-card {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 25px;
+    padding: 38px;
+    background: white;
+    border: 1px solid #D7EFEC;
+    border-radius: 24px;
+    box-shadow: 0 12px 35px rgba(31,69,66,.06);
+    transition: .3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(50,159,152,.12);
+}
+
+/* IKON */
+
+.info-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    background: #E5F7F5;
+    border: 1px solid #C6EAE6;
+    font-size: 30px;
+}
+
+/* LABEL */
+
+.info-label.important {
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 30px;
+    background: #E5F7F5;
+    color: #329F98;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+/* JUDUL */
+
+.info-content h3 {
+    margin-top: 15px;
+    color: #1F4542;
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+}
+
+.info-content h4 {
+    margin: 8px 0 18px;
+    color: #329F98;
+    font-size: 16px;
+}
+
+/* PARAGRAF */
+
+.info-content > p {
+    margin-bottom: 15px;
+    color: #587773;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* DETAIL INFORMASI */
+
+.info-detail {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.info-detail div {
+    padding: 17px;
+    border-radius: 15px;
+    background: #F0FAF9;
+    border: 1px solid #D7EFEC;
+}
+
+.info-detail span {
+    display: block;
+    color: #66847F;
+    font-size: 10px;
+    margin-bottom: 6px;
+}
+
+.info-detail strong {
+    color: #247A75;
+    font-size: 12px;
+}
+
+/* KOTAK PENGUMUMAN */
+
+.announcement-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 15px;
+    background: #EAF8F6;
+    border: 1px solid #C6EAE6;
+}
+
+.announcement-box > span {
+    font-size: 22px;
+}
+
+.announcement-box strong {
+    display: block;
+    color: #329F98;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.announcement-box p {
+    color: #587773;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 768px) {
+    .latest-section {
+        padding: 55px 0 65px;
+    }
+
+    .info-card {
+        grid-template-columns: 1fr;
+        padding: 23px;
+        gap: 15px;
+    }
+
+    .info-icon {
+        width: 58px;
+        height: 58px;
+    }
+
+    .info-content h3 {
+        font-size: 24px;
+    }
+
+    .info-detail {
+        grid-template-columns: 1fr;
+    }
 }
